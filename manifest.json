@@ -1,0 +1,24 @@
+{
+  "base_sha": "cad7d56e51d0b28cfc09c77fa738bc0591d22cc6",
+  "codex_version": "codex-cli 0.177.3",
+  "files": {
+    "expected_paths.txt": "bd6e267f3c43b854d456873c165ce8b4fae454faadaad1b048e5c8ec73b40fee",
+    "last_message.txt": "f027f31aba1f5885533f6df81ef2c7f65c1a0347c5a52d07e2434713e38f6a76",
+    "payload.json": "1a5e4c1f4175f2a7e1b6d1b6e033a143c6a495a073de9d9a8945d4431e0ec1a1",
+    "profile.json": "c049e3a7505b67a0676751e7f9cd0b1d8078be8fc04d6feb57ff31218e714014",
+    "prompt.txt": "7535404b6535a1ce4c8d258d682563c907f5d97d428a572be41828e83851a7a2",
+    "review_schema.json": "2587b4f69cf438012d4323a8c1d49ab3123ef3f97d39f7d1497faabd9e2e2fe9",
+    "scope.json": "110f972be3c0db65a161bf9a1f877254e07aabf7d8b42db6c724305bea57d785",
+    "trace.err": "7424e0a8ebd7e4fab8c396150e5a305f3725fa9ba5ef1d52de76e9758f64a859",
+    "trace.jsonl": "05829b82a655a669b0473ebe779f5f3c79312b65bffdd3ea091fac9ece09367f"
+  },
+  "head_sha": "4e6c6100b88828734268b1156cf140f5d32474c0",
+  "isolation_profile_version": "codex-isolated-v3",
+  "model": "gpt-6.3-astra",
+  "output_schema_sha256": "2587b4f69cf438012d4323a8c1d49ab3123ef3f97d39f7d1497faabd9e2e2fe9",
+  "payload_sha256": "1a5e4c1f4175f2a7e1b6d1b6e033a143c6a495a073de9d9a8945d4431e0ec1a1",
+  "pr": 51,
+  "prompt_sha256": "7535404b6535a1ce4c8d258d682563c907f5d97d428a572be41828e83851a7a2",
+  "repository": "Silly-Jam/vynr-web",
+  "schema_version": "codex-evidence/1"
+}

@@ -1,0 +1,48 @@
+{
+  "base_ref": "cad7d56e51d0b28cfc09c77fa738bc0591d22cc6",
+  "base_sha": "cad7d56e51d0b28cfc09c77fa738bc0591d22cc6",
+  "codex_version": "codex-cli 0.177.3",
+  "disabled_features": [
+    "apps",
+    "plugins",
+    "remote_plugin",
+    "plugin_sharing",
+    "skill_search",
+    "skill_mcp_dependency_install",
+    "hooks",
+    "multi_agent",
+    "multi_agent_v2",
+    "browser_use",
+    "browser_use_external",
+    "browser_use_full_cdp_access",
+    "computer_use",
+    "tool_call_mcp_elicitation",
+    "enable_mcp_apps",
+    "standalone_web_search"
+  ],
+  "head_sha": "4e6c6100b88828734268b1156cf140f5d32474c0",
+  "hermetic_home": true,
+  "isolation_profile_version": "codex-isolated-v3",
+  "mcp_servers": {},
+  "model": "gpt-6.3-astra",
+  "output_schema_sha256": "2587b4f69cf438012d4323a8c1d49ab3123ef3f97d39f7d1497faabd9e2e2fe9",
+  "payload_sha256": "1a5e4c1f4175f2a7e1b6d1b6e033a143c6a495a073de9d9a8945d4431e0ec1a1",
+  "prompt_sha256": "7535404b6535a1ce4c8d258d682563c907f5d97d428a572be41828e83851a7a2",
+  "repo_state": {
+    "clean_after": true,
+    "clean_before": true,
+    "head_after": "4e6c6100b88828734268b1156cf140f5d32474c0",
+    "head_before": "4e6c6100b88828734268b1156cf140f5d32474c0",
+    "stable": true
+  },
+  "review_target": "/private/tmp/wt-vynr-web-51-review",
+  "sandbox": "read-only",
+  "tooling_verification": {
+    "drift": [],
+    "override": false,
+    "root": "/Users/badday/dev/ios/vynr-app/vynr",
+    "status": "verified",
+    "verified": true
+  },
+  "web_search": false
+}

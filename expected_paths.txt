@@ -1,0 +1,2 @@
+app/terms/page.tsx
+lib/__tests__/terms-open-data.test.ts
