@@ -1,0 +1,56 @@
+[
+  {
+    "path": "app/globals.css",
+    "name": "diff-0001.patch",
+    "line_count": 57,
+    "sha256": "bda9f7ab5794c78905ddd0b9fa0604595922aefb322e556bc1020f58005e8f64"
+  },
+  {
+    "path": "app/revisions/[edition]/change-browser.tsx",
+    "name": "diff-0002.patch",
+    "line_count": 89,
+    "sha256": "0ed6daaefccdfd2b7e68a9de9eef1703ff9dafdd23388aa82790098a64955f7b"
+  },
+  {
+    "path": "app/revisions/[edition]/change-list.tsx",
+    "name": "diff-0003.patch",
+    "line_count": 58,
+    "sha256": "e2ac2b9bf7af582a31949d5c9aef9e6145c007d8ebf0d420a92b6cde378c385f"
+  },
+  {
+    "path": "app/revisions/[edition]/changes/route.ts",
+    "name": "diff-0004.patch",
+    "line_count": 27,
+    "sha256": "304198a52d2cb660d2ffaee6e0ee21fc308c3a0576a00948fe5a3263d695707c"
+  },
+  {
+    "path": "app/revisions/[edition]/page.tsx",
+    "name": "diff-0005.patch",
+    "line_count": 144,
+    "sha256": "63b82ecf25afa09dce3124ad81f8e2487293e9d5c7db93d4e3ba0e526f95090c"
+  },
+  {
+    "path": "app/revisions/page.tsx",
+    "name": "diff-0006.patch",
+    "line_count": 130,
+    "sha256": "d25d02390749b5089b34bd15701353749cec13c5121308c8709085bdbab6366d"
+  },
+  {
+    "path": "lib/__tests__/revisions.test.ts",
+    "name": "diff-0007.patch",
+    "line_count": 48,
+    "sha256": "bd8a97d82073e6b2a36ea7228698c6c3c0f2096fd0809fbb8bdbfb1817eea37d"
+  },
+  {
+    "path": "lib/revision-browser.ts",
+    "name": "diff-0008.patch",
+    "line_count": 64,
+    "sha256": "4c54248ec18d44d7c5403d266b55cd10d2a2d3b3cc284a0eb843156d77f45fa5"
+  },
+  {
+    "path": "lib/revisions.ts",
+    "name": "diff-0009.patch",
+    "line_count": 83,
+    "sha256": "1efd1a1a74eea624308ffb170537448af9819c383eb447c7380ffa12200638ca"
+  }
+]

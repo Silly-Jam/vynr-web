@@ -1,0 +1,33 @@
+{
+  "agy_version": "1.6.1",
+  "base_sha": "feab0e80a6ce306e8276083ea263698a946cf6c7",
+  "files": {
+    "diff-0001.patch": "bda9f7ab5794c78905ddd0b9fa0604595922aefb322e556bc1020f58005e8f64",
+    "diff-0002.patch": "0ed6daaefccdfd2b7e68a9de9eef1703ff9dafdd23388aa82790098a64955f7b",
+    "diff-0003.patch": "e2ac2b9bf7af582a31949d5c9aef9e6145c007d8ebf0d420a92b6cde378c385f",
+    "diff-0004.patch": "304198a52d2cb660d2ffaee6e0ee21fc308c3a0576a00948fe5a3263d695707c",
+    "diff-0005.patch": "63b82ecf25afa09dce3124ad81f8e2487293e9d5c7db93d4e3ba0e526f95090c",
+    "diff-0006.patch": "d25d02390749b5089b34bd15701353749cec13c5121308c8709085bdbab6366d",
+    "diff-0007.patch": "bd8a97d82073e6b2a36ea7228698c6c3c0f2096fd0809fbb8bdbfb1817eea37d",
+    "diff-0008.patch": "4c54248ec18d44d7c5403d266b55cd10d2a2d3b3cc284a0eb843156d77f45fa5",
+    "diff-0009.patch": "1efd1a1a74eea624308ffb170537448af9819c383eb447c7380ffa12200638ca",
+    "expected_paths.txt": "f9001d62471f05bb7dcaefd9403b27d5ae9b0b0ffb7d2f6996a3c00ae755fd80",
+    "inputs-index.json": "620d169c9dfb47c828e1993632e00fc3f411c851e02f3eebfbf3c0623538cf4c",
+    "payload.json": "6b02503e171e3991c4be9986e39a398ce0972921582eb89ed6e87ba39800b92c",
+    "profile.json": "819c82a91d4bd412e1e20211cb4ae6523f672359596e41d017dc92555f8e11c7",
+    "prompt.txt": "611e873024f6af01b5da72f0cd6dd3ea373ab7f4366bed0c588e5207d2713d0c",
+    "review_schema.json": "2587b4f69cf438012d4323a8c1d49ab3123ef3f97d39f7d1497faabd9e2e2fe9",
+    "scope.json": "962b7290502827ab460a7ff17606ef2e487fc0df4441f414d5d28a9d4df8d781",
+    "trace.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "trace.jsonl": "79f1f496a7b79ec7346d59037a03e58a232ac4110448ea34d9896d68671e06ac"
+  },
+  "head_sha": "43f01496afa2e1ed043d2c5da62d8103f8021522",
+  "isolation_profile_version": "agy-isolated-v1",
+  "model": "gemini-pro-orchestrator-neon",
+  "output_schema_sha256": "2587b4f69cf438012d4323a8c1d49ab3123ef3f97d39f7d1497faabd9e2e2fe9",
+  "payload_sha256": "6b02503e171e3991c4be9986e39a398ce0972921582eb89ed6e87ba39800b92c",
+  "pr": 49,
+  "prompt_sha256": "611e873024f6af01b5da72f0cd6dd3ea373ab7f4366bed0c588e5207d2713d0c",
+  "repository": "Silly-Jam/vynr-web",
+  "schema_version": "agy-evidence/1"
+}
