@@ -1,0 +1,18 @@
+{
+  "evidence_commit": "b0a33c1cb132e5e53b7baeb5da6d7d0d5ff25c87",
+  "dispositions": [
+    {
+      "finding_id": "CDX-d2296103b9165cd5",
+      "disposition": "fixed",
+      "commits": ["142dd2207d0eb78cb4e7b90192b80d3675a24faa"],
+      "rationale": "Removed explicit .ts extension from the ../sources import in lib/__tests__/about-sources.test.ts matching repository test conventions; verified with npx tsc --noEmit (exit 0)."
+    },
+    {
+      "finding_id": "CDX-ab75329ff36ae580",
+      "disposition": "fixed",
+      "commits": ["142dd2207d0eb78cb4e7b90192b80d3675a24faa"],
+      "rationale": "Scoped the /about integration assertions strictly to the slice between id=\"sources\" and id=\"silly-jam\", checking the definition list, getActiveReferenceSources().map, <dt>{source.name}.</dt>, source.links.map, href={link.url}, and rel=\"noopener noreferrer\"."
+    }
+  ],
+  "attestation": "Both isolated Codex findings on 835431c6b903b3f81b63e6f5c5bd71fa7619f0e6 were fixed in 142dd2207d0eb78cb4e7b90192b80d3675a24faa with npx tsc --noEmit, npm test (234/234), and npm run lint all exiting 0."
+}
