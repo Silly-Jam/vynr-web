@@ -1,0 +1,48 @@
+{
+  "base_ref": "aca5889437df1a1392d611fe2acd795463dd4cad",
+  "base_sha": "aca5889437df1a1392d611fe2acd795463dd4cad",
+  "codex_version": "codex-cli 0.174.0",
+  "disabled_features": [
+    "apps",
+    "plugins",
+    "remote_plugin",
+    "plugin_sharing",
+    "skill_search",
+    "skill_mcp_dependency_install",
+    "hooks",
+    "multi_agent",
+    "multi_agent_v2",
+    "browser_use",
+    "browser_use_external",
+    "browser_use_full_cdp_access",
+    "computer_use",
+    "tool_call_mcp_elicitation",
+    "enable_mcp_apps",
+    "standalone_web_search"
+  ],
+  "head_sha": "bc8eb920c325cbfda4036e346a704ac45ce817b4",
+  "hermetic_home": true,
+  "isolation_profile_version": "codex-isolated-v3",
+  "mcp_servers": {},
+  "model": "gpt-6-astra",
+  "output_schema_sha256": "2587b4f69cf438012d4323a8c1d49ab3123ef3f97d39f7d1497faabd9e2e2fe9",
+  "payload_sha256": "f648f2fdb9598afa987f005ec17a6630d3442f6170907783a33d633661b01775",
+  "prompt_sha256": "ebc73d081dce6621200196aafd3cf9047ffcd098d10c6bcdd7a577b6a7e7351e",
+  "repo_state": {
+    "clean_after": true,
+    "clean_before": true,
+    "head_after": "bc8eb920c325cbfda4036e346a704ac45ce817b4",
+    "head_before": "bc8eb920c325cbfda4036e346a704ac45ce817b4",
+    "stable": true
+  },
+  "review_target": "/Volumes/Disk Pro Media/vynr/scratch/excusion-gate/web-pr46",
+  "sandbox": "read-only",
+  "tooling_verification": {
+    "drift": [],
+    "override": false,
+    "root": "/Volumes/Disk Pro Media/vynr/scratch/excusion-gate/tooling",
+    "status": "verified",
+    "verified": true
+  },
+  "web_search": false
+}
