@@ -1,0 +1,14 @@
+[
+  {
+    "path": "app/globals.css",
+    "name": "diff-0001.patch",
+    "line_count": 37,
+    "sha256": "ce7a8bf85bd048b3958c52096a600ddd6f56595cbe3c2259197ae032f3b64b61"
+  },
+  {
+    "path": "app/revisions/[edition]/page.tsx",
+    "name": "diff-0002.patch",
+    "line_count": 47,
+    "sha256": "a904c8027107ccdf431558a6225e636c6dd20fe9794d441c65266c5011ad65c8"
+  }
+]

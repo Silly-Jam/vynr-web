@@ -1,0 +1,26 @@
+{
+  "agy_version": "1.6.1",
+  "base_sha": "cf4ec7be8a8ff15f4332eba05ab90901eebbe752",
+  "files": {
+    "diff-0001.patch": "ce7a8bf85bd048b3958c52096a600ddd6f56595cbe3c2259197ae032f3b64b61",
+    "diff-0002.patch": "a904c8027107ccdf431558a6225e636c6dd20fe9794d441c65266c5011ad65c8",
+    "expected_paths.txt": "3a5a8d239639666cafad23388c4423f51e41cac79330d3038fc0cb30315a9eff",
+    "inputs-index.json": "6000dfb618827f1ede8f045ed0a6775a198ad016403f75ddf7b4861ff1bfc349",
+    "payload.json": "86b0bcfa86565812262357d9132a6c44b42dba27ae24a0205f0d42efcf791cba",
+    "profile.json": "752d6cfd3a9dbd2f6fa4099f97b757661a28df31e660d9f5c99bbfddfa27c0b0",
+    "prompt.txt": "4ddcd38e5cb98f475bfd3e9222df0bed031295a1296655922ba20440f187e37f",
+    "review_schema.json": "2587b4f69cf438012d4323a8c1d49ab3123ef3f97d39f7d1497faabd9e2e2fe9",
+    "scope.json": "f9a678f4394a5507124ad45016af11ebeebc61a37977196dbaddd9e0e0ff65ab",
+    "trace.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "trace.jsonl": "3104d290b3d4317c5c7c72f3a74812ef81da820a6a61afc537829fdc2177b8e8"
+  },
+  "head_sha": "eb28a6532fd04438cbd8f2981d16aeefbcdcf1da",
+  "isolation_profile_version": "agy-isolated-v1",
+  "model": "gemini-pro-orchestrator-neon",
+  "output_schema_sha256": "2587b4f69cf438012d4323a8c1d49ab3123ef3f97d39f7d1497faabd9e2e2fe9",
+  "payload_sha256": "86b0bcfa86565812262357d9132a6c44b42dba27ae24a0205f0d42efcf791cba",
+  "pr": 48,
+  "prompt_sha256": "4ddcd38e5cb98f475bfd3e9222df0bed031295a1296655922ba20440f187e37f",
+  "repository": "Silly-Jam/vynr-web",
+  "schema_version": "agy-evidence/1"
+}

@@ -1,0 +1,40 @@
+{
+  "agy_version": "1.6.1",
+  "allow_non_workspace_access": false,
+  "base_ref": "cf4ec7be8a8ff15f4332eba05ab90901eebbe752",
+  "base_sha": "cf4ec7be8a8ff15f4332eba05ab90901eebbe752",
+  "denied_permissions": [
+    "command(*)",
+    "download_url(*)",
+    "execute_url(*)",
+    "mcp(*)",
+    "read_url(*)",
+    "write_file(*)"
+  ],
+  "disable_slash_commands": true,
+  "head_sha": "eb28a6532fd04438cbd8f2981d16aeefbcdcf1da",
+  "inputs_dir": "/private/var/folders/pp/56k21xrn21s6z9_77f97jqy00000gn/T/review-merge-7tb4a0qi/agy-pr48-z4tptvx4/inputs",
+  "isolation_profile_version": "agy-isolated-v1",
+  "model": "gemini-pro-orchestrator-neon",
+  "output_schema_sha256": "2587b4f69cf438012d4323a8c1d49ab3123ef3f97d39f7d1497faabd9e2e2fe9",
+  "payload_sha256": "86b0bcfa86565812262357d9132a6c44b42dba27ae24a0205f0d42efcf791cba",
+  "permission_mode": "request-review",
+  "prompt_sha256": "4ddcd38e5cb98f475bfd3e9222df0bed031295a1296655922ba20440f187e37f",
+  "provider": "agy",
+  "repo_state": {
+    "clean_after": true,
+    "clean_before": true,
+    "head_after": "eb28a6532fd04438cbd8f2981d16aeefbcdcf1da",
+    "head_before": "eb28a6532fd04438cbd8f2981d16aeefbcdcf1da",
+    "stable": true
+  },
+  "review_target": "/Users/badday/dev/ios/vynr-app/vynr-web/.worktrees/revisions978/.worktrees/agy-review-pr48-eb28a653",
+  "sandbox": true,
+  "tooling_verification": {
+    "drift": [],
+    "override": false,
+    "root": "/Users/badday/dev/ios/vynr-app/vynr/.worktrees/sjam521-978-tools",
+    "status": "verified",
+    "verified": true
+  }
+}

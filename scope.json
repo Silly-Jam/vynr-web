@@ -1,0 +1,12 @@
+{
+  "base_sha": "cf4ec7be8a8ff15f4332eba05ab90901eebbe752",
+  "blobs": {
+    "app/globals.css": "0a011a0d070dd88da3b6a8667b45c4161fb61d33",
+    "app/revisions/[edition]/page.tsx": "940cda2dc06e7e36dc66bc539bb6b45d72a3ddce"
+  },
+  "expected_paths": [
+    "app/globals.css",
+    "app/revisions/[edition]/page.tsx"
+  ],
+  "head_sha": "eb28a6532fd04438cbd8f2981d16aeefbcdcf1da"
+}

@@ -1,0 +1,37 @@
+diff --git a/app/globals.css b/app/globals.css
+index afa8e8617ce7493f6bfd52ff609140e736a838d3..0a011a0d070dd88da3b6a8667b45c4161fb61d33 100644
+--- a/app/globals.css
++++ b/app/globals.css
+@@ -1366,3 +1366,32 @@ g:focus-visible .focus-ring {
+ @media (max-width: 759px) {
+   .guide-map-grid { grid-template-columns: minmax(0, 1fr); }
+ }
++
++/* Editions can have tens of thousands of rows. Keep styles out of the
++   repeated HTML and React payload so the full record fits in one page. */
++.revision-change {
++  display: flex;
++  gap: 0.75rem;
++  align-items: baseline;
++  padding: 0.4rem 0;
++  border-bottom: 1px solid var(--atlas-separator);
++}
++
++.revision-change > span:first-child {
++  flex: 0 0 4.5rem;
++  font-size: 0.75rem;
++  letter-spacing: 0.04em;
++  text-transform: uppercase;
++  color: var(--atlas-text-placeholder);
++}
++
++.revision-change > span:last-child {
++  flex: 1;
++  font-size: 0.925rem;
++  color: var(--atlas-text);
++}
++
++.revision-change > span:last-child > span {
++  color: var(--atlas-text-secondary);
++  font-size: 0.85rem;
++}
