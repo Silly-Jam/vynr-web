@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "editionId": "epoch-973",
+  "generatedAt": "2026-12-05T22:02:03Z",
+  "from": {
+    "epoch": 972,
+    "commit": "8e57b6dc1860b2d5b9624fc32911e907273a4736",
+    "committedAt": "2026-12-05T10:58:01+08:00",
+    "registrySha256": "e75bde5e8f870b9fbf0d76e0d86b479e2320632abfc3e850c05844ff7dd40ba1"
+  },
+  "to": {
+    "epoch": 973,
+    "commit": "43c0bf1f856b663021efb589191ba56b45e57f26",
+    "committedAt": "2026-12-06T06:01:25+08:00",
+    "registrySha256": "7ec2c65379f3862d0e18b9dbafacafd16b40aac937ea987db5ae4eb116cee5db"
+  },
+  "changeCount": 25,
+  "categories": [
+    {
+      "category": "Producers",
+      "added": 3,
+      "updated": 0,
+      "removed": 0
+    },
+    {
+      "category": "Producer knowledge",
+      "added": 2,
+      "updated": 0,
+      "removed": 0
+    },
+    {
+      "category": "Regions",
+      "added": 0,
+      "updated": 3,
+      "removed": 0
+    },
+    {
+      "category": "Map country names",
+      "added": 0,
+      "updated": 17,
+      "removed": 0
+    }
+  ],
+  "changes": [
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Bodega Bouza",
+      "label": "Bodega Bouza",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "I Giusti & Zanza",
+      "label": "I Giusti & Zanza",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Kakhetian Traditional Winemaking",
+      "label": "Kakhetian Traditional Winemaking",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:it:i-giusti-and-zanza",
+      "label": "I Giusti & Zanza",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:ge:kakhetian-traditional-winemaking",
+      "label": "Kakhetian Traditional Winemaking",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Kakheti",
+      "label": "Kakheti",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Maldonado",
+      "label": "Maldonado",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Tuscany",
+      "label": "Tuscany",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Map country names",
+      "kind": "updated",
+      "id": "Akrotiri",
+      "label": "Akrotiri",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Map country names",
+      "kind": "updated",
+      "id": "American Samoa",
+      "label": "American Samoa",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Map country names",
+      "kind": "updated",
+      "id": "Cayman Is.",
+      "label": "Cayman Is.",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Map country names",
+      "kind": "updated",
+      "id": "Cook Is.",
+      "label": "Cook Is.",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Map country names",
+      "kind": "updated",
+      "id": "Dhekelia",
+      "label": "Dhekelia",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Map country names",
+      "kind": "updated",
+      "id": "Fr. Polynesia",
+      "label": "Fr. Polynesia",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Map country names",
+      "kind": "updated",
+      "id": "Heard I. and McDonald Is.",
+      "label": "Heard I. and McDonald Is.",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Map country names",
+      "kind": "updated",
+      "id": "Indian Ocean Ter.",
+      "label": "Indian Ocean Ter.",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Map country names",
+      "kind": "updated",
+      "id": "New Caledonia",
+      "label": "New Caledonia",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Map country names",
+      "kind": "updated",
+      "id": "Niue",
+      "label": "Niue",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Map country names",
+      "kind": "updated",
+      "id": "Norfolk Island",
+      "label": "Norfolk Island",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Map country names",
+      "kind": "updated",
+      "id": "Pitcairn Is.",
+      "label": "Pitcairn Is.",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Map country names",
+      "kind": "updated",
+      "id": "Puerto Rico",
+      "label": "Puerto Rico",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Map country names",
+      "kind": "updated",
+      "id": "S. Geo. and the Is.",
+      "label": "S. Geo. and the Is.",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Map country names",
+      "kind": "updated",
+      "id": "St. Pierre and Miquelon",
+      "label": "St. Pierre and Miquelon",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Map country names",
+      "kind": "updated",
+      "id": "U.S. Minor Outlying Is.",
+      "label": "U.S. Minor Outlying Is.",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Map country names",
+      "kind": "updated",
+      "id": "Wallis and Futuna Is.",
+      "label": "Wallis and Futuna Is.",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    }
+  ]
+}
