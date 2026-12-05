@@ -1,0 +1,3135 @@
+{
+  "schemaVersion": 1,
+  "editionId": "epoch-972",
+  "generatedAt": "2026-12-05T02:59:06Z",
+  "from": {
+    "epoch": 971,
+    "commit": "bc95c98880501a787b108b6b75d2e6926af0ff30",
+    "committedAt": "2026-11-28T18:24:17+08:00",
+    "registrySha256": "b350054d27d35a5c8b27dad8561800d99189a53c8257f94f59c7540f494df980"
+  },
+  "to": {
+    "epoch": 972,
+    "commit": "8e57b6dc1860b2d5b9624fc32911e907273a4736",
+    "committedAt": "2026-12-05T10:58:01+08:00",
+    "registrySha256": "e75bde5e8f870b9fbf0d76e0d86b479e2320632abfc3e850c05844ff7dd40ba1"
+  },
+  "changeCount": 337,
+  "categories": [
+    {
+      "category": "Producers",
+      "added": 39,
+      "updated": 0,
+      "removed": 0
+    },
+    {
+      "category": "Producer knowledge",
+      "added": 37,
+      "updated": 4,
+      "removed": 0
+    },
+    {
+      "category": "Appellations",
+      "added": 0,
+      "updated": 11,
+      "removed": 0
+    },
+    {
+      "category": "Regions",
+      "added": 0,
+      "updated": 6,
+      "removed": 0
+    },
+    {
+      "category": "Map country names",
+      "added": 240,
+      "updated": 0,
+      "removed": 0
+    }
+  ],
+  "changes": [
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Alovini",
+      "label": "Alovini",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Antica Cascina dei Conti di Roero",
+      "label": "Antica Cascina dei Conti di Roero",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Axios",
+      "label": "Axios",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Azienda Agricola Alberto Oggero",
+      "label": "Azienda Agricola Alberto Oggero",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Azienda Agricola Alessandro Fedrizzi",
+      "label": "Azienda Agricola Alessandro Fedrizzi",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Azienda Agricola La Colombarola",
+      "label": "Azienda Agricola La Colombarola",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Azienda Agricola Maria Bortolotti",
+      "label": "Azienda Agricola Maria Bortolotti",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "B True Wines",
+      "label": "B True Wines",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Barlow Vineyards",
+      "label": "Barlow Vineyards",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Behrens Family Winery",
+      "label": "Behrens Family Winery",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Benevolent Neglect",
+      "label": "Benevolent Neglect",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Blankiet Estate",
+      "label": "Blankiet Estate",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Cantina Valbreda di Forato Flavio",
+      "label": "Cantina Valbreda di Forato Flavio",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Cantine Innocenti",
+      "label": "Cantine Innocenti",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Cantine Madonna delle Grazie",
+      "label": "Cantine Madonna delle Grazie",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Carlin de Paolo",
+      "label": "Carlin de Paolo",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Cascina Ca' Rossa",
+      "label": "Cascina Ca' Rossa",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Cascina Chicco",
+      "label": "Cascina Chicco",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Cascina Val del Prete",
+      "label": "Cascina Val del Prete",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Champagne Charles Orban",
+      "label": "Champagne Charles Orban",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Champagne Monial",
+      "label": "Champagne Monial",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Champagne Pierre Leboeuf",
+      "label": "Champagne Pierre Leboeuf",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Deltetto 1953",
+      "label": "Deltetto 1953",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "De’ Ricci",
+      "label": "De’ Ricci",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Domaine François Rapet et Fils",
+      "label": "Domaine François Rapet et Fils",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Domaine Leymarie-Ceci",
+      "label": "Domaine Leymarie-Ceci",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Filippo Gallino",
+      "label": "Filippo Gallino",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Generaj",
+      "label": "Generaj",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Giovanni Almondo",
+      "label": "Giovanni Almondo",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Ida Agnoletti",
+      "label": "Ida Agnoletti",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "LeLuSi Viticoltori Società Agricola",
+      "label": "LeLuSi Viticoltori Società Agricola",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Malvirà",
+      "label": "Malvirà",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Monchiero Carbone",
+      "label": "Monchiero Carbone",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Nicolas Fèvre",
+      "label": "Nicolas Fèvre",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Orsi Vigneto San Vito",
+      "label": "Orsi Vigneto San Vito",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Piccolin Fabio",
+      "label": "Piccolin Fabio",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Tenuta Bonzara",
+      "label": "Tenuta Bonzara",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Tenuta La Pergola",
+      "label": "Tenuta La Pergola",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Vigna Rampante Srl",
+      "label": "Vigna Rampante Srl",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:it:alovini",
+      "label": "Alovini",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:it:antica-cascina-dei-conti-di-roero",
+      "label": "Antica Cascina dei Conti di Roero",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:us:axios",
+      "label": "Axios",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:it:azienda-agricola-alberto-oggero",
+      "label": "Azienda Agricola Alberto Oggero",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:it:azienda-agricola-alessandro-fedrizzi",
+      "label": "Azienda Agricola Alessandro Fedrizzi",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:it:azienda-agricola-la-colombarola",
+      "label": "Azienda Agricola La Colombarola",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:it:azienda-agricola-maria-bortolotti",
+      "label": "Azienda Agricola Maria Bortolotti",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:us:b-true-wines",
+      "label": "B True Wines",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:us:barlow-vineyards",
+      "label": "Barlow Vineyards",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:us:behrens-family-winery",
+      "label": "Behrens Family Winery",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:it:cantina-valbreda-di-forato-flavio",
+      "label": "Cantina Valbreda di Forato Flavio",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:it:cantine-innocenti",
+      "label": "Cantine Innocenti",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:it:cantine-madonna-delle-grazie",
+      "label": "Cantine Madonna delle Grazie",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:it:carlin-de-paolo",
+      "label": "Carlin de Paolo",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:it:cascina-ca-rossa",
+      "label": "Cascina Ca' Rossa",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:it:cascina-chicco",
+      "label": "Cascina Chicco",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:it:cascina-val-del-prete",
+      "label": "Cascina Val del Prete",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:fr:champagne-charles-orban",
+      "label": "Champagne Charles Orban",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:fr:champagne-monial",
+      "label": "Champagne Monial",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:fr:champagne-pierre-leboeuf",
+      "label": "Champagne Pierre Leboeuf",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:it:deltetto-1953",
+      "label": "Deltetto 1953",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:it:de-ricci",
+      "label": "De’ Ricci",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:fr:domaine-francois-rapet-et-fils",
+      "label": "Domaine François Rapet et Fils",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:fr:domaine-leymarie-ceci",
+      "label": "Domaine Leymarie-Ceci",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:it:filippo-gallino",
+      "label": "Filippo Gallino",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:it:generaj",
+      "label": "Generaj",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:it:giovanni-almondo",
+      "label": "Giovanni Almondo",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:it:ida-agnoletti",
+      "label": "Ida Agnoletti",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:it:lelusi-viticoltori-societa-agricola",
+      "label": "LeLuSi Viticoltori Società Agricola",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:it:malvira",
+      "label": "Malvirà",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:it:monchiero-carbone",
+      "label": "Monchiero Carbone",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:fr:nicolas-fevre",
+      "label": "Nicolas Fèvre",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:it:orsi-vigneto-san-vito",
+      "label": "Orsi Vigneto San Vito",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:it:piccolin-fabio",
+      "label": "Piccolin Fabio",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:it:tenuta-bonzara",
+      "label": "Tenuta Bonzara",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:it:tenuta-la-pergola",
+      "label": "Tenuta La Pergola",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:it:vigna-rampante-srl",
+      "label": "Vigna Rampante Srl",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "updated",
+      "id": "prod:at:biohof-n5",
+      "label": "Biohof N°5",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ],
+      "fields": [
+        "summary"
+      ],
+      "otherFieldCount": 6
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "updated",
+      "id": "prod:ch:chatelard-castle-with-fountain",
+      "label": "Châtelard Castle with fountain",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ],
+      "fields": [
+        "summary"
+      ],
+      "otherFieldCount": 6
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "updated",
+      "id": "prod:us:del-dotto-estate-winery--caves",
+      "label": "Del Dotto Estate Winery & Caves",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ],
+      "fields": [
+        "summary"
+      ],
+      "otherFieldCount": 6
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "updated",
+      "id": "prod:hu:lelovits-tamas-pinceszete",
+      "label": "Lelovits Tamás Pincészete",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ],
+      "fields": [
+        "summary"
+      ],
+      "otherFieldCount": 6
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Aglianico del Vulture",
+      "label": "Aglianico del Vulture",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Asolo Prosecco Superiore",
+      "label": "Asolo Prosecco Superiore",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Calistoga",
+      "label": "Calistoga",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Colli Bolognesi",
+      "label": "Colli Bolognesi",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Colli Bolognesi Pignoletto",
+      "label": "Colli Bolognesi Pignoletto",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Prosecco di Conegliano Valdobbiadene",
+      "label": "Prosecco di Conegliano Valdobbiadene",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Roero",
+      "label": "Roero",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Saint-Romain",
+      "label": "Saint-Romain",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Terre Alfieri",
+      "label": "Terre Alfieri",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Vino Nobile di Montepulciano",
+      "label": "Vino Nobile di Montepulciano",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Vougeot",
+      "label": "Vougeot",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Chamery",
+      "label": "Chamery",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 2
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Champagne",
+      "label": "Champagne",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Chigny-les-Roses",
+      "label": "Chigny-les-Roses",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 2
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Cormontreuil",
+      "label": "Cormontreuil",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 2
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Montepulciano",
+      "label": "Montepulciano",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Napa Valley",
+      "label": "Napa Valley",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Afghanistan",
+      "label": "Afghanistan",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Akrotiri",
+      "label": "Akrotiri",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Albania",
+      "label": "Albania",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Algeria",
+      "label": "Algeria",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "American Samoa",
+      "label": "American Samoa",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Andorra",
+      "label": "Andorra",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Angola",
+      "label": "Angola",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Anguilla",
+      "label": "Anguilla",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Antigua and Barb.",
+      "label": "Antigua and Barb.",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Argentina",
+      "label": "Argentina",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Armenia",
+      "label": "Armenia",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Aruba",
+      "label": "Aruba",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Australia",
+      "label": "Australia",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Austria",
+      "label": "Austria",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Azerbaijan",
+      "label": "Azerbaijan",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Bahamas",
+      "label": "Bahamas",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Bahrain",
+      "label": "Bahrain",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Bangladesh",
+      "label": "Bangladesh",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Barbados",
+      "label": "Barbados",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Belarus",
+      "label": "Belarus",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Belgium",
+      "label": "Belgium",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Belize",
+      "label": "Belize",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Benin",
+      "label": "Benin",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Bermuda",
+      "label": "Bermuda",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Bhutan",
+      "label": "Bhutan",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Bolivia",
+      "label": "Bolivia",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Bosnia",
+      "label": "Bosnia",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Botswana",
+      "label": "Botswana",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Br. Indian Ocean Ter.",
+      "label": "Br. Indian Ocean Ter.",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Brazil",
+      "label": "Brazil",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "British Virgin Is.",
+      "label": "British Virgin Is.",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Brunei",
+      "label": "Brunei",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Bulgaria",
+      "label": "Bulgaria",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Burkina Faso",
+      "label": "Burkina Faso",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Burundi",
+      "label": "Burundi",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Cabo Verde",
+      "label": "Cabo Verde",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Cambodia",
+      "label": "Cambodia",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Cameroon",
+      "label": "Cameroon",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Canada",
+      "label": "Canada",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Cayman Is.",
+      "label": "Cayman Is.",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Central African Rep.",
+      "label": "Central African Rep.",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Chad",
+      "label": "Chad",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Chile",
+      "label": "Chile",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "China",
+      "label": "China",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Colombia",
+      "label": "Colombia",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Comoros",
+      "label": "Comoros",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Congo",
+      "label": "Congo",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Cook Is.",
+      "label": "Cook Is.",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Costa Rica",
+      "label": "Costa Rica",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Croatia",
+      "label": "Croatia",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Cuba",
+      "label": "Cuba",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Curaçao",
+      "label": "Curaçao",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Cyprus",
+      "label": "Cyprus",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Czechia",
+      "label": "Czechia",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Côte d'Ivoire",
+      "label": "Côte d'Ivoire",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Dem. Rep. Congo",
+      "label": "Dem. Rep. Congo",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Denmark",
+      "label": "Denmark",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Dhekelia",
+      "label": "Dhekelia",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Djibouti",
+      "label": "Djibouti",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Dominica",
+      "label": "Dominica",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Dominican Rep.",
+      "label": "Dominican Rep.",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Ecuador",
+      "label": "Ecuador",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Egypt",
+      "label": "Egypt",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "El Salvador",
+      "label": "El Salvador",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Eq. Guinea",
+      "label": "Eq. Guinea",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Eritrea",
+      "label": "Eritrea",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Estonia",
+      "label": "Estonia",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "eSwatini",
+      "label": "eSwatini",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Ethiopia",
+      "label": "Ethiopia",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Faeroe Is.",
+      "label": "Faeroe Is.",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Falkland Is.",
+      "label": "Falkland Is.",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Fiji",
+      "label": "Fiji",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Finland",
+      "label": "Finland",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Fr. Polynesia",
+      "label": "Fr. Polynesia",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Fr. S. Antarctic Lands",
+      "label": "Fr. S. Antarctic Lands",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "France",
+      "label": "France",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Gabon",
+      "label": "Gabon",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Gambia",
+      "label": "Gambia",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Georgia",
+      "label": "Georgia",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Germany",
+      "label": "Germany",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Ghana",
+      "label": "Ghana",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Greece",
+      "label": "Greece",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Greenland",
+      "label": "Greenland",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Grenada",
+      "label": "Grenada",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Guam",
+      "label": "Guam",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Guatemala",
+      "label": "Guatemala",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Guernsey",
+      "label": "Guernsey",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Guinea",
+      "label": "Guinea",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Guinea-Bissau",
+      "label": "Guinea-Bissau",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Guyana",
+      "label": "Guyana",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Haiti",
+      "label": "Haiti",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Heard I. and McDonald Is.",
+      "label": "Heard I. and McDonald Is.",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Honduras",
+      "label": "Honduras",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Hong Kong",
+      "label": "Hong Kong",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Hungary",
+      "label": "Hungary",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Iceland",
+      "label": "Iceland",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "India",
+      "label": "India",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Indian Ocean Ter.",
+      "label": "Indian Ocean Ter.",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Indonesia",
+      "label": "Indonesia",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Iran",
+      "label": "Iran",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Iraq",
+      "label": "Iraq",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Ireland",
+      "label": "Ireland",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Isle of Man",
+      "label": "Isle of Man",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Israel",
+      "label": "Israel",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Italy",
+      "label": "Italy",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Jamaica",
+      "label": "Jamaica",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Japan",
+      "label": "Japan",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Jersey",
+      "label": "Jersey",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Jordan",
+      "label": "Jordan",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Kazakhstan",
+      "label": "Kazakhstan",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Kenya",
+      "label": "Kenya",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Kiribati",
+      "label": "Kiribati",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Kosovo",
+      "label": "Kosovo",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Kuwait",
+      "label": "Kuwait",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Kyrgyzstan",
+      "label": "Kyrgyzstan",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Laos",
+      "label": "Laos",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Latvia",
+      "label": "Latvia",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Lebanon",
+      "label": "Lebanon",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Lesotho",
+      "label": "Lesotho",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Liberia",
+      "label": "Liberia",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Libya",
+      "label": "Libya",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Liechtenstein",
+      "label": "Liechtenstein",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Lithuania",
+      "label": "Lithuania",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Luxembourg",
+      "label": "Luxembourg",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Macao",
+      "label": "Macao",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Madagascar",
+      "label": "Madagascar",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Malawi",
+      "label": "Malawi",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Malaysia",
+      "label": "Malaysia",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Maldives",
+      "label": "Maldives",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Mali",
+      "label": "Mali",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Malta",
+      "label": "Malta",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Marshall Is.",
+      "label": "Marshall Is.",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Mauritania",
+      "label": "Mauritania",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Mauritius",
+      "label": "Mauritius",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Mexico",
+      "label": "Mexico",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Micronesia",
+      "label": "Micronesia",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Moldova",
+      "label": "Moldova",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Monaco",
+      "label": "Monaco",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Mongolia",
+      "label": "Mongolia",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Montenegro",
+      "label": "Montenegro",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Montserrat",
+      "label": "Montserrat",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Morocco",
+      "label": "Morocco",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Mozambique",
+      "label": "Mozambique",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Myanmar",
+      "label": "Myanmar",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "N. Cyprus",
+      "label": "N. Cyprus",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "N. Macedonia",
+      "label": "N. Macedonia",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "N. Mariana Is.",
+      "label": "N. Mariana Is.",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Namibia",
+      "label": "Namibia",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Nauru",
+      "label": "Nauru",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Nepal",
+      "label": "Nepal",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Netherlands",
+      "label": "Netherlands",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "New Caledonia",
+      "label": "New Caledonia",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "New Zealand",
+      "label": "New Zealand",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Nicaragua",
+      "label": "Nicaragua",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Niger",
+      "label": "Niger",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Nigeria",
+      "label": "Nigeria",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Niue",
+      "label": "Niue",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Norfolk Island",
+      "label": "Norfolk Island",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "North Korea",
+      "label": "North Korea",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Norway",
+      "label": "Norway",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Oman",
+      "label": "Oman",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Pakistan",
+      "label": "Pakistan",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Palau",
+      "label": "Palau",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Palestine",
+      "label": "Palestine",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Panama",
+      "label": "Panama",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Papua New Guinea",
+      "label": "Papua New Guinea",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Paraguay",
+      "label": "Paraguay",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Peru",
+      "label": "Peru",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Philippines",
+      "label": "Philippines",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Pitcairn Is.",
+      "label": "Pitcairn Is.",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Poland",
+      "label": "Poland",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Portugal",
+      "label": "Portugal",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Puerto Rico",
+      "label": "Puerto Rico",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Qatar",
+      "label": "Qatar",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Romania",
+      "label": "Romania",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Russia",
+      "label": "Russia",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Rwanda",
+      "label": "Rwanda",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "S. Geo. and the Is.",
+      "label": "S. Geo. and the Is.",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "S. Sudan",
+      "label": "S. Sudan",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Saint Helena",
+      "label": "Saint Helena",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Saint Lucia",
+      "label": "Saint Lucia",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Samoa",
+      "label": "Samoa",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "San Marino",
+      "label": "San Marino",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Saudi Arabia",
+      "label": "Saudi Arabia",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Senegal",
+      "label": "Senegal",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Serbia",
+      "label": "Serbia",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Seychelles",
+      "label": "Seychelles",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Sierra Leone",
+      "label": "Sierra Leone",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Singapore",
+      "label": "Singapore",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Sint Maarten",
+      "label": "Sint Maarten",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Slovakia",
+      "label": "Slovakia",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Slovenia",
+      "label": "Slovenia",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Solomon Is.",
+      "label": "Solomon Is.",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Somalia",
+      "label": "Somalia",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Somaliland",
+      "label": "Somaliland",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "South Africa",
+      "label": "South Africa",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "South Korea",
+      "label": "South Korea",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Spain",
+      "label": "Spain",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Sri Lanka",
+      "label": "Sri Lanka",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "St-Barthélemy",
+      "label": "St-Barthélemy",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "St-Martin",
+      "label": "St-Martin",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "St. Kitts and Nevis",
+      "label": "St. Kitts and Nevis",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "St. Pierre and Miquelon",
+      "label": "St. Pierre and Miquelon",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "St. Vin. and Gren.",
+      "label": "St. Vin. and Gren.",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Sudan",
+      "label": "Sudan",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Suriname",
+      "label": "Suriname",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Sweden",
+      "label": "Sweden",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Switzerland",
+      "label": "Switzerland",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Syria",
+      "label": "Syria",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "São Tomé and Principe",
+      "label": "São Tomé and Principe",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Taiwan",
+      "label": "Taiwan",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Tajikistan",
+      "label": "Tajikistan",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Tanzania",
+      "label": "Tanzania",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Thailand",
+      "label": "Thailand",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Timor-Leste",
+      "label": "Timor-Leste",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Togo",
+      "label": "Togo",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Tonga",
+      "label": "Tonga",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Trinidad and Tobago",
+      "label": "Trinidad and Tobago",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Tunisia",
+      "label": "Tunisia",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Turkey",
+      "label": "Turkey",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Turkmenistan",
+      "label": "Turkmenistan",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Turks and Caicos Is.",
+      "label": "Turks and Caicos Is.",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Tuvalu",
+      "label": "Tuvalu",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "U.S. Minor Outlying Is.",
+      "label": "U.S. Minor Outlying Is.",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "U.S. Virgin Is.",
+      "label": "U.S. Virgin Is.",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Uganda",
+      "label": "Uganda",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Ukraine",
+      "label": "Ukraine",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "United Arab Emirates",
+      "label": "United Arab Emirates",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "United Kingdom",
+      "label": "United Kingdom",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "United States",
+      "label": "United States",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Uruguay",
+      "label": "Uruguay",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Uzbekistan",
+      "label": "Uzbekistan",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Vanuatu",
+      "label": "Vanuatu",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Venezuela",
+      "label": "Venezuela",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Vietnam",
+      "label": "Vietnam",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Wallis and Futuna Is.",
+      "label": "Wallis and Futuna Is.",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Yemen",
+      "label": "Yemen",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Zambia",
+      "label": "Zambia",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Zimbabwe",
+      "label": "Zimbabwe",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    },
+    {
+      "category": "Map country names",
+      "kind": "added",
+      "id": "Åland",
+      "label": "Åland",
+      "datasets": [
+        "atlas/atlas_excursion_geography.json"
+      ]
+    }
+  ]
+}
