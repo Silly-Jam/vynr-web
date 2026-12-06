@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { GROUPS, getGuide, versionStamp } from "@/lib/guide";
+import { GROUPS, getGuide, orderedChapters, versionStamp } from "@/lib/guide";
 import ChapterStory from "./ChapterStory";
 import GuideStoryEnhancer from "./GuideStoryEnhancer";
 import MovementMap from "./MovementMap";
@@ -17,8 +17,9 @@ export const metadata: Metadata = {
 
 export default function GuidePage() {
   const guide = getGuide();
+  const chapters = orderedChapters(guide);
   const firstOfGroup = new Map(
-    GROUPS.map((group) => [guide.chapters.find((c) => c.group === group.id)?.id, group.heading] as const),
+    GROUPS.map((group) => [chapters.find((c) => c.group === group.id)?.id, group.heading] as const),
   );
 
   return (
@@ -32,7 +33,7 @@ export default function GuidePage() {
 
       <MovementMap />
 
-      {guide.chapters.map((chapter, index) => (
+      {chapters.map((chapter, index) => (
         <div key={chapter.id}>
           {firstOfGroup.has(chapter.id) && <h2 className="guide-group-heading">{firstOfGroup.get(chapter.id)}</h2>}
           <ChapterStory chapter={chapter} index={index} eagerFirstShot={index === 0} />

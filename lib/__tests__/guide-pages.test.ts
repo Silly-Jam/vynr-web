@@ -5,7 +5,7 @@ import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import GuidePage from '../../app/guide/page';
 import GuideChapterPage, { generateStaticParams } from '../../app/guide/[chapter]/page';
-import { getGuide } from '../guide';
+import { getGuide, orderedChapters } from '../guide';
 
 const read = (path: string) => readFileSync(new URL(`../../${path}`, import.meta.url), 'utf8');
 const guide = getGuide();
@@ -63,10 +63,20 @@ describe('/guide is the whole guide on one page', () => {
     }
   });
 
-  it('then tells every chapter as a story section, in source order', () => {
+  it('then tells every chapter as a story section, grouped by section (orderedChapters)', () => {
     const order = [...indexHtml.matchAll(/<section id="([a-z0-9-]+)" class="guide-chapter"/g)].map(m => m[1]);
-    assert.deepEqual(order, guide.chapters.map(c => c.id));
+    assert.deepEqual(order, orderedChapters(guide).map(c => c.id));
     for (const chapter of guide.chapters) assertStory(indexHtml, chapter.id);
+  });
+
+  it('numbers a chapter page the same as the index (Atlas map and the Journal moved into their sections)', async () => {
+    for (const id of ['atlas-map', 'journal', 'import-cellar']) {
+      const number = orderedChapters(guide).findIndex(c => c.id === id) + 1;
+      const onIndex = indexHtml.slice(indexHtml.indexOf(`<section id="${id}"`));
+      assert.ok(onIndex.startsWith(`<section id="${id}"`), id);
+      assert.match(onIndex.slice(0, 400), new RegExp(`Chapter ${number}<`), `${id} on the index`);
+      assert.match(await chapterHtml(id), new RegExp(`Chapter ${number}<`), `${id} page`);
+    }
   });
 
   it('draws the end-of-drag hold ring and the press-and-hold double ring from the real data', () => {

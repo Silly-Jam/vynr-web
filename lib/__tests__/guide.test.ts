@@ -9,6 +9,7 @@ import {
   getGuide,
   jcsBytes,
   neighbours,
+  orderedChapters,
   tourProjectionDigest,
   verifyBundle,
   versionStamp,
@@ -54,7 +55,7 @@ describe('the bundle is the one vynr generated', () => {
     } else {
       assert.equal(guide.bootstrapEqualityDigest, tourProjectionDigest(guide));
     }
-    assert.equal(tourProjectionDigest(guide), '8b917f987240761775f46bec3b8552730d527fe66a9a30c7583be845ad707181');
+    assert.equal(tourProjectionDigest(guide), '033b9ee2e09ed118d724d52ac6cb24f1d42299cf2570dd9e75d89db1421cb0bb');
   });
 
   it('stamps the version its release tag names', () => {
@@ -104,17 +105,46 @@ describe('the bundle is the one vynr generated', () => {
 });
 
 describe('chapters keep the source order and its groups', () => {
-  it('lists the twelve tour chapters in tour order, with the web-only chapters in their groups', () => {
+  it('keeps the app tour order, with the web-only chapters among them', () => {
     assert.deepEqual(guide.chapters.map(c => c.id), [
       'move', 'jump', 'two-fingers', 'back-across', 'places', 'hold', 'pinch',
-      'add', 'filters', 'follow', 'storage', 'time-lens', 'journal', 'keep-safe',
+      'add', 'filters', 'follow', 'storage', 'time-lens', 'atlas-map', 'atlas-trails',
+      'keep-safe', 'import-cellar', 'journal',
     ]);
-    assert.deepEqual(guide.chapters.filter(c => c.tour === null).map(c => c.id), ['storage', 'keep-safe']);
-    const groups = guide.chapters.map(c => c.group);
-    assert.deepEqual(groups.filter((g, i) => g !== groups[i - 1]), GROUPS.map(g => g.id),
-      'each group is one contiguous run, in GROUPS order');
+    assert.deepEqual(guide.chapters.filter(c => c.tour === null).map(c => c.id), ['storage', 'keep-safe', 'import-cellar']);
     const known: readonly string[] = GROUPS.map(g => g.id);
     for (const chapter of guide.chapters) assert.ok(known.includes(chapter.group), chapter.id);
+  });
+
+  it('lays the chapters out group by group, in GROUPS order, keeping source order within a group', () => {
+    const ordered = orderedChapters(guide);
+    assert.deepEqual(ordered.map(c => c.id), [
+      'move', 'jump', 'two-fingers', 'back-across', 'places', 'hold', 'pinch', 'atlas-map', 'atlas-trails',
+      'add', 'filters', 'follow', 'storage',
+      'time-lens', 'journal',
+      'keep-safe', 'import-cellar',
+    ]);
+    const groups = ordered.map(c => c.group);
+    assert.deepEqual(groups.filter((g, i) => g !== groups[i - 1]), GROUPS.map(g => g.id),
+      'each group is one contiguous run, in GROUPS order');
+    for (const group of GROUPS) {
+      assert.deepEqual(ordered.filter(c => c.group === group.id), guide.chapters.filter(c => c.group === group.id),
+        `${group.id} keeps source order`);
+    }
+    assert.equal(ordered.length, guide.chapters.length);
+  });
+
+  it('puts Atlas map under Getting around and the Journal under Time and memory', () => {
+    const ordered = orderedChapters(guide);
+    const headingOver = (id: string) => {
+      const index = ordered.findIndex(c => c.id === id);
+      return GROUPS.find(g => g.id === ordered[index].group)!.heading;
+    };
+    assert.equal(headingOver('atlas-map'), 'Getting around');
+    assert.equal(headingOver('atlas-trails'), 'Getting around');
+    assert.equal(headingOver('journal'), 'Time and memory');
+    assert.ok(ordered.findIndex(c => c.id === 'atlas-trails') < ordered.findIndex(c => c.id === 'add'),
+      'Atlas map sits inside Getting around, before Your wines begins');
   });
 
   it('gives each chapter its index line and its neighbours', () => {
@@ -123,7 +153,10 @@ describe('chapters keep the source order and its groups', () => {
     assert.equal(getChapter('nope'), undefined);
     assert.deepEqual(neighbours('move'), { previous: undefined, next: getChapter('jump') });
     assert.deepEqual(neighbours('storage'), { previous: getChapter('follow'), next: getChapter('time-lens') });
-    assert.deepEqual(neighbours('keep-safe'), { previous: getChapter('journal'), next: undefined });
+    assert.deepEqual(neighbours('pinch'), { previous: getChapter('hold'), next: getChapter('atlas-map') });
+    assert.deepEqual(neighbours('atlas-trails'), { previous: getChapter('atlas-map'), next: getChapter('add') });
+    assert.deepEqual(neighbours('journal'), { previous: getChapter('time-lens'), next: getChapter('keep-safe') });
+    assert.deepEqual(neighbours('import-cellar'), { previous: getChapter('keep-safe'), next: undefined });
     const storage = getChapter('storage')!;
     assert.equal(chapterLine(storage), storage.summary, 'a web-only chapter leads with its summary');
   });

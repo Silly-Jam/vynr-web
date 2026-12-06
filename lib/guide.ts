@@ -166,9 +166,18 @@ export function getChapter(id: string): Chapter | undefined {
   return getGuide().chapters.find(c => c.id === id)
 }
 
-/** The previous and next chapters in source order. */
+/**
+ * The chapters as the site lays them out: grouped in GROUPS order, source order within each
+ * group. The bundle keeps the app's tour order, which need not keep a group together (vynr
+ * 1.2.1 puts the Atlas map chapters after Time Lens), so the index and prev/next both use this.
+ */
+export function orderedChapters(bundle: GuideBundle): Chapter[] {
+  return GROUPS.flatMap(group => bundle.chapters.filter(c => c.group === group.id))
+}
+
+/** The previous and next chapters in the site's order (`orderedChapters`). */
 export function neighbours(id: string): { previous?: Chapter; next?: Chapter } {
-  const chapters = getGuide().chapters
+  const chapters = orderedChapters(getGuide())
   const index = chapters.findIndex(c => c.id === id)
   return { previous: chapters[index - 1], next: index >= 0 ? chapters[index + 1] : undefined }
 }
