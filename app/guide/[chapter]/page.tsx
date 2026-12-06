@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import ChapterStory from "../ChapterStory";
 import GuideStoryEnhancer from "../GuideStoryEnhancer";
-import { chapterLine, getChapter, getGuide, neighbours, versionStamp } from "@/lib/guide";
+import { chapterLine, getChapter, getGuide, neighbours, orderedChapters, versionStamp } from "@/lib/guide";
 
 // One chapter on its own, in the same story treatment as /guide (spec §6). Only the bundle's
 // chapters exist; any other slug 404s instead of failing a lookup.
@@ -29,7 +29,7 @@ export default async function GuideChapterPage({ params }: { params: Promise<{ c
   const chapter = getChapter(id);
   if (!chapter) notFound();
   const guide = getGuide();
-  const index = guide.chapters.findIndex((c) => c.id === chapter.id);
+  const index = orderedChapters(guide).findIndex((c) => c.id === chapter.id);
   const { previous, next } = neighbours(chapter.id);
 
   return (

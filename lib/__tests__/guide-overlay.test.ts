@@ -31,7 +31,8 @@ function perCallout(prims: OverlayPrimitive[]): OverlayPrimitive[][] {
 
 describe('the overlay draws in the app display space', () => {
   it('reads each frame size from the JPEG itself', () => {
-    assert.deepEqual(jpegSize(frame('walkthrough-01-cellar.jpg')), { width: 603, height: 1206 });
+    // vynr 1.2.1's captures crop the status bar: the full-screen frames are 1127 px high.
+    assert.deepEqual(jpegSize(frame('walkthrough-01-cellar.jpg')), { width: 603, height: 1127 });
     assert.deepEqual(jpegSize(frame('walkthrough-06-record-bar.jpg')), { width: 603, height: 131 });
     assert.throws(() => jpegSize(Buffer.from('not a jpeg')), /not a JPEG/);
   });
@@ -68,9 +69,11 @@ describe('the overlay is the app overlay, on the real chapters', () => {
     const s = shot('move', 0);
     const prims = drawn(s);
     const ring = prims[1] as Extract<OverlayPrimitive, { kind: 'ring' }>;
-    close(ring.x, 0.01 * 200 - 4);
-    close(ring.w, 0.98 * 200 + 8);
-    assert.deepEqual(fingers(prims).map(f => [f.cx, f.cy]), [[100, 328]]);
+    // The 603 × 1127 frame fits the box height-limited: 400 high, 603 / 1127 × 400 = 214.02 wide.
+    const width = 603 / 1127 * 400;
+    close(ring.x, 0.01 * width - 4);
+    close(ring.w, 0.98 * width + 8);
+    assert.deepEqual(fingers(prims).map(f => [f.cx, f.cy]), [[107.01, 322.96]]);
     assert.equal(paths(prims, 'arrow').length, 0, 'a callout with a trace draws no badge arrow');
     assert.equal(paths(prims, 'movement').length, 1);
   });
