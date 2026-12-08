@@ -34,7 +34,7 @@ describe('support page is a bounded, static release surface', () => {
     const phrases = [
       'By default, your data is stored locally on your device.',
       'If iCloud is on for vynr, the data is stored in your private iCloud database using Apple CloudKit.',
-      'Settings → Delete All Wine Data permanently removes wine records, saved label images, retained import source files, and associated import history from this device and your private iCloud backup. Journal entries and cellar layout remain on your device and, if iCloud is on, are backed up again.',
+      'Settings → Delete All Wine Data permanently removes wine records, saved label images, retained import source files, and associated import history from this device (and synced devices when iCloud sync is on) and from any older iCloud backup records. Journal entries and cellar layout remain on your device and, if iCloud sync is on, stay synced.',
       'Uninstalling the app removes local data from the device, but does not delete published Share or Assistant Link data. Use the in-app revoke or delete control for those services.',
     ];
 
