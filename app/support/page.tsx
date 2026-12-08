@@ -79,9 +79,9 @@ export default function SupportPage() {
         <p>
           Settings → Delete All Wine Data permanently removes wine records,
           saved label images, retained import source files, and associated import
-          history from this device and your private iCloud backup. Journal
-          entries and cellar layout remain on your device and, if iCloud is on,
-          are backed up again.
+          history from this device (and synced devices when iCloud sync is on)
+          and from any older iCloud backup records. Journal entries and cellar
+          layout remain on your device and, if iCloud sync is on, stay synced.
         </p>
         <p>
           Uninstalling the app removes local data from the device, but does not

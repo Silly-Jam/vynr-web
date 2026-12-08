@@ -258,16 +258,17 @@ export default function PrivacyPage() {
         <h2>Your control</h2>
         <ul>
           <li>
-            You can use the app without iCloud backup by turning off iCloud access
+            You can use the app without iCloud sync by turning off iCloud access
             for vynr in iOS Settings.
           </li>
           <li>You can delete individual entries inside the app at any time.</li>
           <li>
             Settings → Delete All Wine Data permanently removes wine records,
             saved label images, retained import source files, and associated
-            import history from this device and your private iCloud backup.
-            Journal entries and cellar layout remain on your device and, if
-            iCloud is on, are backed up again.
+            import history from this device (and synced devices when iCloud sync
+            is on) and from any older iCloud backup records. Journal entries and
+            cellar layout remain on your device and, if iCloud sync is on, stay
+            synced.
           </li>
           <li>
             You can revoke or delete Share and Assistant Link publications.
