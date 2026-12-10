@@ -1,0 +1,2843 @@
+{
+  "schemaVersion": 1,
+  "editionId": "epoch-974",
+  "generatedAt": "2026-12-10T15:50:43Z",
+  "from": {
+    "epoch": 973,
+    "commit": "43c0bf1f856b663021efb589191ba56b45e57f26",
+    "committedAt": "2026-12-06T06:01:25+08:00",
+    "registrySha256": "7ec2c65379f3862d0e18b9dbafacafd16b40aac937ea987db5ae4eb116cee5db"
+  },
+  "to": {
+    "epoch": 974,
+    "commit": "e6434e5098827f066cf05adacf47a6c917c20194",
+    "committedAt": "2026-12-10T23:49:52+08:00",
+    "registrySha256": "bd0e76b9c434d706784dc7c4c59cd1e1181684b7533f01d60241ab4fd68b15ce"
+  },
+  "changeCount": 263,
+  "categories": [
+    {
+      "category": "Vintage weather",
+      "added": 4,
+      "updated": 0,
+      "removed": 0
+    },
+    {
+      "category": "Producers",
+      "added": 46,
+      "updated": 14,
+      "removed": 1
+    },
+    {
+      "category": "Producer knowledge",
+      "added": 46,
+      "updated": 5,
+      "removed": 1
+    },
+    {
+      "category": "Appellations",
+      "added": 0,
+      "updated": 114,
+      "removed": 0
+    },
+    {
+      "category": "Regions",
+      "added": 2,
+      "updated": 27,
+      "removed": 2
+    },
+    {
+      "category": "Producer registries",
+      "added": 0,
+      "updated": 1,
+      "removed": 0
+    }
+  ],
+  "changes": [
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2023:growing",
+      "label": "weather:geo:fr:chablis:2023:growing",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2023:harvest",
+      "label": "weather:geo:fr:chablis:2023:harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2023:growing",
+      "label": "weather:geo:nz:marlborough-gi:2023:growing",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2023:harvest",
+      "label": "weather:geo:nz:marlborough-gi:2023:harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Algodón Wine Estate S.R.L.",
+      "label": "Algodón Wine Estate S.R.L.",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Amalaya",
+      "label": "Amalaya",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Andeluna",
+      "label": "Andeluna",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Antonio Mas Wines",
+      "label": "Antonio Mas Wines",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Bodega Atamisque",
+      "label": "Bodega Atamisque",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Bodega Carinae",
+      "label": "Bodega Carinae",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Bodega Don Bosco",
+      "label": "Bodega Don Bosco",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Bodega El Tránsito",
+      "label": "Bodega El Tránsito",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Bodega Lagarde",
+      "label": "Bodega Lagarde",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Bodega Nanni",
+      "label": "Bodega Nanni",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Bodega SinFin",
+      "label": "Bodega SinFin",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Bodegas Etchart",
+      "label": "Bodegas Etchart",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Bodegas Krontiras",
+      "label": "Bodegas Krontiras",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Bodegas y Viñedos Cavas de Don Arturo S.A.",
+      "label": "Bodegas y Viñedos Cavas de Don Arturo S.A.",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Domaine Pansiot",
+      "label": "Domaine Pansiot",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Domaine St Diego",
+      "label": "Domaine St Diego",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Domiciano",
+      "label": "Domiciano",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Finca Agostino",
+      "label": "Finca Agostino",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Geyerhof",
+      "label": "Geyerhof",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Herbert Högl - Vogelleithen",
+      "label": "Herbert Högl - Vogelleithen",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Kawachi Wine Company",
+      "label": "Kawachi Wine Company",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Vistandes",
+      "label": "Vistandes",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "WEINerLEBEN Czipin",
+      "label": "WEINerLEBEN Czipin",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Weingut & Gästehaus Berger",
+      "label": "Weingut & Gästehaus Berger",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Weingut & Heuriger Buchecker",
+      "label": "Weingut & Heuriger Buchecker",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Weingut Aigner",
+      "label": "Weingut Aigner",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Weingut Anton Hagen",
+      "label": "Weingut Anton Hagen",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Weingut Dam",
+      "label": "Weingut Dam",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Weingut Forstreiter",
+      "label": "Weingut Forstreiter",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Weingut Gruber - Wachau",
+      "label": "Weingut Gruber - Wachau",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Weingut Gründl",
+      "label": "Weingut Gründl",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Weingut Hermann Moser",
+      "label": "Weingut Hermann Moser",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Weingut Högl",
+      "label": "Weingut Högl",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Weingut Johann Donabaum",
+      "label": "Weingut Johann Donabaum",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Weingut Josef Jamek",
+      "label": "Weingut Josef Jamek",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Weingut Leopold Figl",
+      "label": "Weingut Leopold Figl",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Weingut Philipp Bründlmayer",
+      "label": "Weingut Philipp Bründlmayer",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Weingut Schauer",
+      "label": "Weingut Schauer",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Weingut Tegernseerhof",
+      "label": "Weingut Tegernseerhof",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Weingut Thomas Gritsch",
+      "label": "Weingut Thomas Gritsch",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Weingut Tom Dockner",
+      "label": "Weingut Tom Dockner",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Weingut Türk",
+      "label": "Weingut Türk",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Weingut Vorspannhof Mayr",
+      "label": "Weingut Vorspannhof Mayr",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Weingärtnerei Graf",
+      "label": "Weingärtnerei Graf",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Weinkultur Preiß",
+      "label": "Weinkultur Preiß",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Winzerhof Familie Dockner",
+      "label": "Winzerhof Familie Dockner",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "updated",
+      "id": "Bacalhôa",
+      "label": "Bacalhôa",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ],
+      "fields": [
+        "primary_appellation",
+        "primary_region"
+      ],
+      "otherFieldCount": 4
+    },
+    {
+      "category": "Producers",
+      "kind": "updated",
+      "id": "Bodegas Menade",
+      "label": "Bodegas Menade",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ],
+      "fields": [
+        "primary_appellation",
+        "primary_region"
+      ],
+      "otherFieldCount": 4
+    },
+    {
+      "category": "Producers",
+      "kind": "updated",
+      "id": "BOND",
+      "label": "BOND",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ],
+      "fields": [
+        "primary_appellation"
+      ],
+      "otherFieldCount": 3
+    },
+    {
+      "category": "Producers",
+      "kind": "updated",
+      "id": "Chateau Purcari",
+      "label": "Chateau Purcari",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ],
+      "fields": [
+        "primary_appellation",
+        "primary_region"
+      ],
+      "otherFieldCount": 2
+    },
+    {
+      "category": "Producers",
+      "kind": "updated",
+      "id": "Château Fabre Gasparets",
+      "label": "Château Fabre Gasparets",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Producers",
+      "kind": "updated",
+      "id": "Detert Family Vineyards",
+      "label": "Detert Family Vineyards",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ],
+      "fields": [
+        "primary_appellation"
+      ],
+      "otherFieldCount": 3
+    },
+    {
+      "category": "Producers",
+      "kind": "updated",
+      "id": "Domaine Collet",
+      "label": "Domaine Collet",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ],
+      "fields": [
+        "primary_appellation"
+      ],
+      "otherFieldCount": 3
+    },
+    {
+      "category": "Producers",
+      "kind": "updated",
+      "id": "Domaine de Terrebrune",
+      "label": "Domaine de Terrebrune",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ],
+      "fields": [
+        "primary_appellation"
+      ],
+      "otherFieldCount": 2
+    },
+    {
+      "category": "Producers",
+      "kind": "updated",
+      "id": "Kirkland Signature",
+      "label": "Kirkland Signature",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ],
+      "fields": [
+        "primary_region"
+      ],
+      "otherFieldCount": 4
+    },
+    {
+      "category": "Producers",
+      "kind": "updated",
+      "id": "Le Vieux Donjon",
+      "label": "Le Vieux Donjon",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ],
+      "fields": [
+        "primary_appellation"
+      ],
+      "otherFieldCount": 2
+    },
+    {
+      "category": "Producers",
+      "kind": "updated",
+      "id": "Oakville Winery",
+      "label": "Oakville Winery",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ],
+      "fields": [
+        "primary_appellation"
+      ],
+      "otherFieldCount": 3
+    },
+    {
+      "category": "Producers",
+      "kind": "updated",
+      "id": "Podere Giardino",
+      "label": "Podere Giardino",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ],
+      "fields": [
+        "primary_appellation"
+      ],
+      "otherFieldCount": 2
+    },
+    {
+      "category": "Producers",
+      "kind": "updated",
+      "id": "Sacha Lichine",
+      "label": "Sacha Lichine",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ],
+      "fields": [
+        "primary_appellation",
+        "primary_region"
+      ],
+      "otherFieldCount": 4
+    },
+    {
+      "category": "Producers",
+      "kind": "updated",
+      "id": "Tenuta di Caseo",
+      "label": "Tenuta di Caseo",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ],
+      "fields": [
+        "known_cuvees",
+        "primary_appellation",
+        "primary_region"
+      ],
+      "otherFieldCount": 4
+    },
+    {
+      "category": "Producers",
+      "kind": "removed",
+      "id": "Famille Fabre",
+      "label": "Famille Fabre",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:ar:algodon-wine-estate-s-r-l",
+      "label": "Algodón Wine Estate S.R.L.",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:ar:amalaya",
+      "label": "Amalaya",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:ar:andeluna",
+      "label": "Andeluna",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:ar:antonio-mas-wines",
+      "label": "Antonio Mas Wines",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:ar:bodega-atamisque",
+      "label": "Bodega Atamisque",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:ar:bodega-carinae",
+      "label": "Bodega Carinae",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:ar:bodega-don-bosco",
+      "label": "Bodega Don Bosco",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:ar:bodega-el-transito",
+      "label": "Bodega El Tránsito",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:ar:bodega-lagarde",
+      "label": "Bodega Lagarde",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:ar:bodega-nanni",
+      "label": "Bodega Nanni",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:ar:bodega-sinfin",
+      "label": "Bodega SinFin",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:ar:bodegas-etchart",
+      "label": "Bodegas Etchart",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:ar:bodegas-krontiras",
+      "label": "Bodegas Krontiras",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:ar:bodegas-y-vinedos-cavas-de-don-arturo-s-a",
+      "label": "Bodegas y Viñedos Cavas de Don Arturo S.A.",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:fr:domaine-pansiot",
+      "label": "Domaine Pansiot",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:ar:domaine-st-diego",
+      "label": "Domaine St Diego",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:ar:domiciano",
+      "label": "Domiciano",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:ar:finca-agostino",
+      "label": "Finca Agostino",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:at:geyerhof",
+      "label": "Geyerhof",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:at:herbert-hogl-vogelleithen",
+      "label": "Herbert Högl - Vogelleithen",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:jp:kawachi-wine-company",
+      "label": "Kawachi Wine Company",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:ar:vistandes",
+      "label": "Vistandes",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:at:weinerleben-czipin",
+      "label": "WEINerLEBEN Czipin",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:at:weingut-and-gastehaus-berger",
+      "label": "Weingut & Gästehaus Berger",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:at:weingut-and-heuriger-buchecker",
+      "label": "Weingut & Heuriger Buchecker",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:at:weingut-aigner",
+      "label": "Weingut Aigner",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:at:weingut-anton-hagen",
+      "label": "Weingut Anton Hagen",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:at:weingut-dam",
+      "label": "Weingut Dam",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:at:weingut-forstreiter",
+      "label": "Weingut Forstreiter",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:at:weingut-gruber-wachau",
+      "label": "Weingut Gruber - Wachau",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:at:weingut-grundl",
+      "label": "Weingut Gründl",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:at:weingut-hermann-moser",
+      "label": "Weingut Hermann Moser",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:at:weingut-hogl",
+      "label": "Weingut Högl",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:at:weingut-johann-donabaum",
+      "label": "Weingut Johann Donabaum",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:at:weingut-josef-jamek",
+      "label": "Weingut Josef Jamek",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:at:weingut-leopold-figl",
+      "label": "Weingut Leopold Figl",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:at:weingut-philipp-brundlmayer",
+      "label": "Weingut Philipp Bründlmayer",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:at:weingut-schauer",
+      "label": "Weingut Schauer",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:at:weingut-tegernseerhof",
+      "label": "Weingut Tegernseerhof",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:at:weingut-thomas-gritsch",
+      "label": "Weingut Thomas Gritsch",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:at:weingut-tom-dockner",
+      "label": "Weingut Tom Dockner",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:at:weingut-turk",
+      "label": "Weingut Türk",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:at:weingut-vorspannhof-mayr",
+      "label": "Weingut Vorspannhof Mayr",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:at:weingartnerei-graf",
+      "label": "Weingärtnerei Graf",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:at:weinkultur-preiss",
+      "label": "Weinkultur Preiß",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:at:winzerhof-familie-dockner",
+      "label": "Winzerhof Familie Dockner",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "updated",
+      "id": "prod:us:benevolent-neglect",
+      "label": "Benevolent Neglect",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ],
+      "fields": [
+        "summary"
+      ],
+      "otherFieldCount": 6
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "updated",
+      "id": "prod:es:caves-ventura-soler",
+      "label": "Caves Ventura Soler",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ],
+      "fields": [
+        "summary"
+      ],
+      "otherFieldCount": 6
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "updated",
+      "id": "prod:fr:domaine-de-la-janasse",
+      "label": "Domaine de la Janasse",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ],
+      "fields": [
+        "summary"
+      ],
+      "otherFieldCount": 6
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "updated",
+      "id": "prod:it:il-poggione",
+      "label": "Il Poggione",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ],
+      "fields": [
+        "summary"
+      ],
+      "otherFieldCount": 6
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "updated",
+      "id": "prod:it:tenuta-di-caseo",
+      "label": "Tenuta di Caseo",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ],
+      "fields": [
+        "summary"
+      ],
+      "otherFieldCount": 0
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "removed",
+      "id": "prod:fr:famille-fabre",
+      "label": "prod:fr:famille-fabre",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Alentejo",
+      "label": "Alentejo",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [
+        "typical_wine_type"
+      ],
+      "otherFieldCount": 0
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Arione",
+      "label": "Arione",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Asti",
+      "label": "Asti",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Baden",
+      "label": "Baden",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [
+        "typical_wine_type"
+      ],
+      "otherFieldCount": 0
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Barbera d'Alba",
+      "label": "Barbera d'Alba",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Barbera d'Asti",
+      "label": "Barbera d'Asti",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Barossa Valley",
+      "label": "Barossa Valley",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Bordeaux",
+      "label": "Bordeaux",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [
+        "typical_wine_type"
+      ],
+      "otherFieldCount": 0
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Boscareto",
+      "label": "Boscareto",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Bourgogne Hautes-Côtes de Nuits",
+      "label": "Bourgogne Hautes-Côtes de Nuits",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Bricco Boschis",
+      "label": "Bricco Boschis",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Bricco delle Viole",
+      "label": "Bricco delle Viole",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Brunate",
+      "label": "Brunate",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Burgenland",
+      "label": "Burgenland",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [
+        "typical_wine_type"
+      ],
+      "otherFieldCount": 0
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Bussia",
+      "label": "Bussia",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Cafayate",
+      "label": "Cafayate",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Cannonau di Sardegna",
+      "label": "Cannonau di Sardegna",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Cannubi",
+      "label": "Cannubi",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Cannubi Boschis",
+      "label": "Cannubi Boschis",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Carmignano",
+      "label": "Carmignano",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Cerequio",
+      "label": "Cerequio",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Cerretta",
+      "label": "Cerretta",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Chablis Grand Cru",
+      "label": "Chablis Grand Cru",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Chablis Premier Cru",
+      "label": "Chablis Premier Cru",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Chambolle-Musigny",
+      "label": "Chambolle-Musigny",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Chassagne-Montrachet",
+      "label": "Chassagne-Montrachet",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [
+        "typical_wine_type"
+      ],
+      "otherFieldCount": 0
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Clare Valley",
+      "label": "Clare Valley",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Coonawarra",
+      "label": "Coonawarra",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Corbières",
+      "label": "Corbières",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Crozes-Hermitage",
+      "label": "Crozes-Hermitage",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Curicó Valley",
+      "label": "Curicó Valley",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [
+        "typical_wine_type"
+      ],
+      "otherFieldCount": 0
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Dolcetto d'Alba",
+      "label": "Dolcetto d'Alba",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Douro",
+      "label": "Douro",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [
+        "typical_wine_type"
+      ],
+      "otherFieldCount": 0
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Etna",
+      "label": "Etna",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Falletto",
+      "label": "Falletto",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Fiano di Avellino",
+      "label": "Fiano di Avellino",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Francia",
+      "label": "Francia",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Ghemme",
+      "label": "Ghemme",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Ginestra",
+      "label": "Ginestra",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Greco di Tufo",
+      "label": "Greco di Tufo",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Hunter Valley",
+      "label": "Hunter Valley",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Kremstal",
+      "label": "Kremstal",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "La Serra",
+      "label": "La Serra",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Ladoix",
+      "label": "Ladoix",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [
+        "typical_wine_type"
+      ],
+      "otherFieldCount": 0
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Lambrusco",
+      "label": "Lambrusco",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Lazzarito",
+      "label": "Lazzarito",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Luberon",
+      "label": "Luberon",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [
+        "typical_wine_type"
+      ],
+      "otherFieldCount": 0
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Luján de Cuyo",
+      "label": "Luján de Cuyo",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Maipo Valley",
+      "label": "Maipo Valley",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Maipu",
+      "label": "Maipu",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Margaret River",
+      "label": "Margaret River",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [
+        "typical_wine_type"
+      ],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Mariondino",
+      "label": "Mariondino",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Marsannay",
+      "label": "Marsannay",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [
+        "typical_wine_type"
+      ],
+      "otherFieldCount": 0
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "McLaren Vale",
+      "label": "McLaren Vale",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Mendoza",
+      "label": "Mendoza",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [
+        "typical_wine_type"
+      ],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Monprivato",
+      "label": "Monprivato",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Montefalco Sagrantino",
+      "label": "Montefalco Sagrantino",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Montepulciano d'Abruzzo",
+      "label": "Montepulciano d'Abruzzo",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Monvigliero",
+      "label": "Monvigliero",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Morellino di Scansano",
+      "label": "Morellino di Scansano",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Mosconi",
+      "label": "Mosconi",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Mosel",
+      "label": "Mosel",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Muscadet Sèvre et Maine",
+      "label": "Muscadet Sèvre et Maine",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Médoc",
+      "label": "Médoc",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Nahe",
+      "label": "Nahe",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Napa Valley",
+      "label": "Napa Valley",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Nizza",
+      "label": "Nizza",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Nuits-Saint-Georges",
+      "label": "Nuits-Saint-Georges",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Pajana",
+      "label": "Pajana",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Palmela",
+      "label": "Palmela",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [
+        "parent_region"
+      ],
+      "otherFieldCount": 0
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Petit Chablis",
+      "label": "Petit Chablis",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Pfalz",
+      "label": "Pfalz",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Pira",
+      "label": "Pira",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Pouilly-Fuissé",
+      "label": "Pouilly-Fuissé",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Pouilly-Fumé",
+      "label": "Pouilly-Fumé",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Prosecco di Conegliano Valdobbiadene",
+      "label": "Prosecco di Conegliano Valdobbiadene",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Puligny-Montrachet",
+      "label": "Puligny-Montrachet",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Ravera",
+      "label": "Ravera",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Rheingau",
+      "label": "Rheingau",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Rheinhessen",
+      "label": "Rheinhessen",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Rocche dell'Annunziata",
+      "label": "Rocche dell'Annunziata",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Rocche di Castiglione",
+      "label": "Rocche di Castiglione",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Rosso di Montalcino",
+      "label": "Rosso di Montalcino",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Rosso di Montepulciano",
+      "label": "Rosso di Montepulciano",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Russian River Valley",
+      "label": "Russian River Valley",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Saint-Véran",
+      "label": "Saint-Véran",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Salice Salentino",
+      "label": "Salice Salentino",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "San Rafael",
+      "label": "San Rafael",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Sarmassa",
+      "label": "Sarmassa",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Savennières",
+      "label": "Savennières",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Setúbal",
+      "label": "Setúbal",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [
+        "parent_region"
+      ],
+      "otherFieldCount": 0
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Sforzato di Valtellina",
+      "label": "Sforzato di Valtellina",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Soave",
+      "label": "Soave",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Soave Classico",
+      "label": "Soave Classico",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Sta. Rita Hills",
+      "label": "Sta. Rita Hills",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Stellenbosch",
+      "label": "Stellenbosch",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Südsteiermark",
+      "label": "Südsteiermark",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Taurasi",
+      "label": "Taurasi",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Toscana",
+      "label": "Toscana",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [
+        "typical_wine_type"
+      ],
+      "otherFieldCount": 0
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Touraine-Chenonceaux",
+      "label": "Touraine-Chenonceaux",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [
+        "typical_wine_type"
+      ],
+      "otherFieldCount": 0
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Traisental",
+      "label": "Traisental",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Tupungato",
+      "label": "Tupungato",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Uco Valley",
+      "label": "Uco Valley",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Valtellina Superiore",
+      "label": "Valtellina Superiore",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Verdicchio dei Castelli di Jesi",
+      "label": "Verdicchio dei Castelli di Jesi",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Vermentino di Gallura",
+      "label": "Vermentino di Gallura",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Vernaccia di San Gimignano",
+      "label": "Vernaccia di San Gimignano",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Vigna Rionda",
+      "label": "Vigna Rionda",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Vignane",
+      "label": "Vignane",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Villero",
+      "label": "Villero",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Vino Nobile di Montepulciano",
+      "label": "Vino Nobile di Montepulciano",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Vouvray",
+      "label": "Vouvray",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Willamette Valley",
+      "label": "Willamette Valley",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Yarra Valley",
+      "label": "Yarra Valley",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Regions",
+      "kind": "added",
+      "id": "Península de Setúbal",
+      "label": "Península de Setúbal",
+      "datasets": [
+        "atlas/regions_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Regions",
+      "kind": "added",
+      "id": "Ștefan Vodă",
+      "label": "Ștefan Vodă",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ]
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Alentejo",
+      "label": "Alentejo",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ],
+      "fields": [
+        "typical_wine_type"
+      ],
+      "otherFieldCount": 0
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Avize",
+      "label": "Avize",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 2
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Baden",
+      "label": "Baden",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ],
+      "fields": [
+        "typical_wine_type"
+      ],
+      "otherFieldCount": 0
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Bekaa Valley",
+      "label": "Bekaa Valley",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ],
+      "fields": [
+        "typical_wine_type"
+      ],
+      "otherFieldCount": 0
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Burgenland",
+      "label": "Burgenland",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ],
+      "fields": [
+        "typical_wine_type"
+      ],
+      "otherFieldCount": 0
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Burgundy",
+      "label": "Burgundy",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ],
+      "fields": [
+        "typical_wine_type"
+      ],
+      "otherFieldCount": 0
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Champillon",
+      "label": "Champillon",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 2
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Cramant",
+      "label": "Cramant",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 2
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Douro",
+      "label": "Douro",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ],
+      "fields": [
+        "typical_wine_type"
+      ],
+      "otherFieldCount": 0
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Japan",
+      "label": "Japan",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Mendoza",
+      "label": "Mendoza",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ],
+      "fields": [
+        "typical_wine_type"
+      ],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Montbré",
+      "label": "Montbré",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 2
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Mutigny",
+      "label": "Mutigny",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 2
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Oger",
+      "label": "Oger",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 2
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Okanagan Valley",
+      "label": "Okanagan Valley",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ],
+      "fields": [
+        "typical_wine_type"
+      ],
+      "otherFieldCount": 0
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Pargny-lès-Reims",
+      "label": "Pargny-lès-Reims",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 2
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Sacy",
+      "label": "Sacy",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 2
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Sermiers",
+      "label": "Sermiers",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 2
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Tikveš",
+      "label": "Tikveš",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ],
+      "fields": [
+        "typical_wine_type"
+      ],
+      "otherFieldCount": 0
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Tours-sur-Marne",
+      "label": "Tours-sur-Marne",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 2
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Vaudemange",
+      "label": "Vaudemange",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 2
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Villers-aux-Nœuds",
+      "label": "Villers-aux-Nœuds",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 2
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Villers-Marmery",
+      "label": "Villers-Marmery",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 2
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Voipreux",
+      "label": "Voipreux",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 2
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Wachau",
+      "label": "Wachau",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Yoichi",
+      "label": "Yoichi",
+      "datasets": [
+        "atlas/regions_v1_extended.json"
+      ],
+      "fields": [
+        "typical_wine_type"
+      ],
+      "otherFieldCount": 0
+    },
+    {
+      "category": "Regions",
+      "kind": "updated",
+      "id": "Étréchy",
+      "label": "Étréchy",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 2
+    },
+    {
+      "category": "Regions",
+      "kind": "removed",
+      "id": "Purcari",
+      "label": "Purcari",
+      "datasets": [
+        "atlas/regions_v1_core.json"
+      ]
+    },
+    {
+      "category": "Regions",
+      "kind": "removed",
+      "id": "Setúbal",
+      "label": "Setúbal",
+      "datasets": [
+        "atlas/regions_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producer registries",
+      "kind": "updated",
+      "id": "prod:pt:jose-maria-da-fonseca",
+      "label": "José Maria da Fonseca",
+      "datasets": [
+        "ocr/producers_v1_wikidata.json"
+      ],
+      "fields": [
+        "primary_region"
+      ],
+      "otherFieldCount": 0
+    }
+  ]
+}
