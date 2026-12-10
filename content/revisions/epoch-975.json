@@ -1,0 +1,2682 @@
+{
+  "schemaVersion": 1,
+  "editionId": "epoch-975",
+  "generatedAt": "2026-12-10T22:28:16Z",
+  "from": {
+    "epoch": 974,
+    "commit": "e6434e5098827f066cf05adacf47a6c917c20194",
+    "committedAt": "2026-12-10T23:49:52+08:00",
+    "registrySha256": "bd0e76b9c434d706784dc7c4c59cd1e1181684b7533f01d60241ab4fd68b15ce"
+  },
+  "to": {
+    "epoch": 975,
+    "commit": "a91cb4e9f54ed78eb02173bd331c7189a813a2b9",
+    "committedAt": "2026-12-11T06:27:34+08:00",
+    "registrySha256": "ee2df75a56f3b9d41d99bf26185365502533c58c1560ebad815039d5bfb95e4d"
+  },
+  "changeCount": 278,
+  "categories": [
+    {
+      "category": "Vintage weather",
+      "added": 218,
+      "updated": 0,
+      "removed": 0
+    },
+    {
+      "category": "Producers",
+      "added": 1,
+      "updated": 5,
+      "removed": 0
+    },
+    {
+      "category": "Producer knowledge",
+      "added": 1,
+      "updated": 4,
+      "removed": 0
+    },
+    {
+      "category": "Appellations",
+      "added": 0,
+      "updated": 49,
+      "removed": 0
+    }
+  ],
+  "changes": [
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:1990:growing",
+      "label": "Bordeaux · 1990 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:1990:harvest",
+      "label": "Bordeaux · 1990 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:1991:growing",
+      "label": "Bordeaux · 1991 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:1991:harvest",
+      "label": "Bordeaux · 1991 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:1992:growing",
+      "label": "Bordeaux · 1992 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:1992:harvest",
+      "label": "Bordeaux · 1992 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:1993:growing",
+      "label": "Bordeaux · 1993 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:1993:harvest",
+      "label": "Bordeaux · 1993 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:1994:growing",
+      "label": "Bordeaux · 1994 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:1994:harvest",
+      "label": "Bordeaux · 1994 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:1995:growing",
+      "label": "Bordeaux · 1995 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:1995:harvest",
+      "label": "Bordeaux · 1995 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:1996:growing",
+      "label": "Bordeaux · 1996 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:1996:harvest",
+      "label": "Bordeaux · 1996 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:1997:growing",
+      "label": "Bordeaux · 1997 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:1997:harvest",
+      "label": "Bordeaux · 1997 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:1998:growing",
+      "label": "Bordeaux · 1998 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:1998:harvest",
+      "label": "Bordeaux · 1998 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:1999:growing",
+      "label": "Bordeaux · 1999 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:1999:harvest",
+      "label": "Bordeaux · 1999 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2000:growing",
+      "label": "Bordeaux · 2000 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2000:harvest",
+      "label": "Bordeaux · 2000 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2001:growing",
+      "label": "Bordeaux · 2001 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2001:harvest",
+      "label": "Bordeaux · 2001 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2002:growing",
+      "label": "Bordeaux · 2002 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2002:harvest",
+      "label": "Bordeaux · 2002 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2003:growing",
+      "label": "Bordeaux · 2003 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2003:harvest",
+      "label": "Bordeaux · 2003 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2004:growing",
+      "label": "Bordeaux · 2004 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2004:harvest",
+      "label": "Bordeaux · 2004 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2005:growing",
+      "label": "Bordeaux · 2005 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2005:harvest",
+      "label": "Bordeaux · 2005 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2006:growing",
+      "label": "Bordeaux · 2006 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2006:harvest",
+      "label": "Bordeaux · 2006 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2007:growing",
+      "label": "Bordeaux · 2007 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2007:harvest",
+      "label": "Bordeaux · 2007 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2008:growing",
+      "label": "Bordeaux · 2008 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2008:harvest",
+      "label": "Bordeaux · 2008 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2009:growing",
+      "label": "Bordeaux · 2009 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2009:harvest",
+      "label": "Bordeaux · 2009 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2010:growing",
+      "label": "Bordeaux · 2010 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2010:harvest",
+      "label": "Bordeaux · 2010 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2011:growing",
+      "label": "Bordeaux · 2011 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2011:harvest",
+      "label": "Bordeaux · 2011 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2012:growing",
+      "label": "Bordeaux · 2012 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2012:harvest",
+      "label": "Bordeaux · 2012 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2013:growing",
+      "label": "Bordeaux · 2013 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2013:harvest",
+      "label": "Bordeaux · 2013 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2014:growing",
+      "label": "Bordeaux · 2014 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2014:harvest",
+      "label": "Bordeaux · 2014 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2015:growing",
+      "label": "Bordeaux · 2015 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2015:harvest",
+      "label": "Bordeaux · 2015 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2016:growing",
+      "label": "Bordeaux · 2016 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2016:harvest",
+      "label": "Bordeaux · 2016 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2017:growing",
+      "label": "Bordeaux · 2017 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2017:harvest",
+      "label": "Bordeaux · 2017 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2018:growing",
+      "label": "Bordeaux · 2018 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2018:harvest",
+      "label": "Bordeaux · 2018 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2019:growing",
+      "label": "Bordeaux · 2019 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2019:harvest",
+      "label": "Bordeaux · 2019 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2020:growing",
+      "label": "Bordeaux · 2020 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2020:harvest",
+      "label": "Bordeaux · 2020 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2021:growing",
+      "label": "Bordeaux · 2021 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2021:harvest",
+      "label": "Bordeaux · 2021 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2022:growing",
+      "label": "Bordeaux · 2022 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2022:harvest",
+      "label": "Bordeaux · 2022 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2023:growing",
+      "label": "Bordeaux · 2023 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2023:harvest",
+      "label": "Bordeaux · 2023 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2024:growing",
+      "label": "Bordeaux · 2024 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2024:harvest",
+      "label": "Bordeaux · 2024 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2025:growing",
+      "label": "Bordeaux · 2025 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2025:harvest",
+      "label": "Bordeaux · 2025 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2026:growing",
+      "label": "Bordeaux · 2026 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:bordeaux:2026:harvest",
+      "label": "Bordeaux · 2026 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:1990:growing",
+      "label": "Chablis · 1990 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:1990:harvest",
+      "label": "Chablis · 1990 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:1991:growing",
+      "label": "Chablis · 1991 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:1991:harvest",
+      "label": "Chablis · 1991 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:1992:growing",
+      "label": "Chablis · 1992 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:1992:harvest",
+      "label": "Chablis · 1992 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:1993:growing",
+      "label": "Chablis · 1993 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:1993:harvest",
+      "label": "Chablis · 1993 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:1994:growing",
+      "label": "Chablis · 1994 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:1994:harvest",
+      "label": "Chablis · 1994 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:1995:growing",
+      "label": "Chablis · 1995 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:1995:harvest",
+      "label": "Chablis · 1995 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:1996:growing",
+      "label": "Chablis · 1996 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:1996:harvest",
+      "label": "Chablis · 1996 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:1997:growing",
+      "label": "Chablis · 1997 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:1997:harvest",
+      "label": "Chablis · 1997 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:1998:growing",
+      "label": "Chablis · 1998 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:1998:harvest",
+      "label": "Chablis · 1998 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:1999:growing",
+      "label": "Chablis · 1999 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:1999:harvest",
+      "label": "Chablis · 1999 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2000:growing",
+      "label": "Chablis · 2000 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2000:harvest",
+      "label": "Chablis · 2000 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2001:growing",
+      "label": "Chablis · 2001 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2001:harvest",
+      "label": "Chablis · 2001 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2002:growing",
+      "label": "Chablis · 2002 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2002:harvest",
+      "label": "Chablis · 2002 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2003:growing",
+      "label": "Chablis · 2003 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2003:harvest",
+      "label": "Chablis · 2003 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2004:growing",
+      "label": "Chablis · 2004 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2004:harvest",
+      "label": "Chablis · 2004 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2005:growing",
+      "label": "Chablis · 2005 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2005:harvest",
+      "label": "Chablis · 2005 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2006:growing",
+      "label": "Chablis · 2006 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2006:harvest",
+      "label": "Chablis · 2006 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2007:growing",
+      "label": "Chablis · 2007 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2007:harvest",
+      "label": "Chablis · 2007 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2008:growing",
+      "label": "Chablis · 2008 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2008:harvest",
+      "label": "Chablis · 2008 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2009:growing",
+      "label": "Chablis · 2009 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2009:harvest",
+      "label": "Chablis · 2009 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2010:growing",
+      "label": "Chablis · 2010 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2010:harvest",
+      "label": "Chablis · 2010 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2011:growing",
+      "label": "Chablis · 2011 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2011:harvest",
+      "label": "Chablis · 2011 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2012:growing",
+      "label": "Chablis · 2012 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2012:harvest",
+      "label": "Chablis · 2012 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2013:growing",
+      "label": "Chablis · 2013 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2013:harvest",
+      "label": "Chablis · 2013 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2014:growing",
+      "label": "Chablis · 2014 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2014:harvest",
+      "label": "Chablis · 2014 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2015:growing",
+      "label": "Chablis · 2015 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2015:harvest",
+      "label": "Chablis · 2015 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2016:growing",
+      "label": "Chablis · 2016 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2016:harvest",
+      "label": "Chablis · 2016 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2017:growing",
+      "label": "Chablis · 2017 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2017:harvest",
+      "label": "Chablis · 2017 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2018:growing",
+      "label": "Chablis · 2018 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2018:harvest",
+      "label": "Chablis · 2018 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2019:growing",
+      "label": "Chablis · 2019 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2019:harvest",
+      "label": "Chablis · 2019 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2020:growing",
+      "label": "Chablis · 2020 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2020:harvest",
+      "label": "Chablis · 2020 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2021:growing",
+      "label": "Chablis · 2021 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2021:harvest",
+      "label": "Chablis · 2021 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2022:growing",
+      "label": "Chablis · 2022 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2022:harvest",
+      "label": "Chablis · 2022 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2024:growing",
+      "label": "Chablis · 2024 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2024:harvest",
+      "label": "Chablis · 2024 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2025:growing",
+      "label": "Chablis · 2025 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2025:harvest",
+      "label": "Chablis · 2025 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2026:growing",
+      "label": "Chablis · 2026 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:chablis:2026:harvest",
+      "label": "Chablis · 2026 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:1990:growing",
+      "label": "Marlborough · 1990 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:1990:harvest",
+      "label": "Marlborough · 1990 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:1991:growing",
+      "label": "Marlborough · 1991 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:1991:harvest",
+      "label": "Marlborough · 1991 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:1992:growing",
+      "label": "Marlborough · 1992 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:1992:harvest",
+      "label": "Marlborough · 1992 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:1993:growing",
+      "label": "Marlborough · 1993 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:1993:harvest",
+      "label": "Marlborough · 1993 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:1994:growing",
+      "label": "Marlborough · 1994 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:1994:harvest",
+      "label": "Marlborough · 1994 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:1995:growing",
+      "label": "Marlborough · 1995 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:1995:harvest",
+      "label": "Marlborough · 1995 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:1996:growing",
+      "label": "Marlborough · 1996 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:1996:harvest",
+      "label": "Marlborough · 1996 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:1997:growing",
+      "label": "Marlborough · 1997 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:1997:harvest",
+      "label": "Marlborough · 1997 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:1998:growing",
+      "label": "Marlborough · 1998 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:1998:harvest",
+      "label": "Marlborough · 1998 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:1999:growing",
+      "label": "Marlborough · 1999 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:1999:harvest",
+      "label": "Marlborough · 1999 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2000:growing",
+      "label": "Marlborough · 2000 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2000:harvest",
+      "label": "Marlborough · 2000 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2001:growing",
+      "label": "Marlborough · 2001 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2001:harvest",
+      "label": "Marlborough · 2001 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2002:growing",
+      "label": "Marlborough · 2002 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2002:harvest",
+      "label": "Marlborough · 2002 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2003:growing",
+      "label": "Marlborough · 2003 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2003:harvest",
+      "label": "Marlborough · 2003 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2004:growing",
+      "label": "Marlborough · 2004 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2004:harvest",
+      "label": "Marlborough · 2004 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2005:growing",
+      "label": "Marlborough · 2005 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2005:harvest",
+      "label": "Marlborough · 2005 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2006:growing",
+      "label": "Marlborough · 2006 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2006:harvest",
+      "label": "Marlborough · 2006 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2007:growing",
+      "label": "Marlborough · 2007 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2007:harvest",
+      "label": "Marlborough · 2007 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2008:growing",
+      "label": "Marlborough · 2008 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2008:harvest",
+      "label": "Marlborough · 2008 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2009:growing",
+      "label": "Marlborough · 2009 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2009:harvest",
+      "label": "Marlborough · 2009 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2010:growing",
+      "label": "Marlborough · 2010 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2010:harvest",
+      "label": "Marlborough · 2010 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2011:growing",
+      "label": "Marlborough · 2011 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2011:harvest",
+      "label": "Marlborough · 2011 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2012:growing",
+      "label": "Marlborough · 2012 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2012:harvest",
+      "label": "Marlborough · 2012 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2013:growing",
+      "label": "Marlborough · 2013 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2013:harvest",
+      "label": "Marlborough · 2013 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2014:growing",
+      "label": "Marlborough · 2014 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2014:harvest",
+      "label": "Marlborough · 2014 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2015:growing",
+      "label": "Marlborough · 2015 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2015:harvest",
+      "label": "Marlborough · 2015 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2016:growing",
+      "label": "Marlborough · 2016 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2016:harvest",
+      "label": "Marlborough · 2016 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2017:growing",
+      "label": "Marlborough · 2017 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2017:harvest",
+      "label": "Marlborough · 2017 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2018:growing",
+      "label": "Marlborough · 2018 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2018:harvest",
+      "label": "Marlborough · 2018 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2019:growing",
+      "label": "Marlborough · 2019 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2019:harvest",
+      "label": "Marlborough · 2019 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2020:growing",
+      "label": "Marlborough · 2020 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2020:harvest",
+      "label": "Marlborough · 2020 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2021:growing",
+      "label": "Marlborough · 2021 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2021:harvest",
+      "label": "Marlborough · 2021 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2022:growing",
+      "label": "Marlborough · 2022 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2022:harvest",
+      "label": "Marlborough · 2022 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2024:growing",
+      "label": "Marlborough · 2024 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2024:harvest",
+      "label": "Marlborough · 2024 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2025:growing",
+      "label": "Marlborough · 2025 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2025:harvest",
+      "label": "Marlborough · 2025 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2026:growing",
+      "label": "Marlborough · 2026 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:nz:marlborough-gi:2026:harvest",
+      "label": "Marlborough · 2026 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "added",
+      "id": "Tommaso Masciantonio - Trappeto di Caprafico",
+      "label": "Tommaso Masciantonio - Trappeto di Caprafico",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ]
+    },
+    {
+      "category": "Producers",
+      "kind": "updated",
+      "id": "Bouchard Père & Fils",
+      "label": "Bouchard Père & Fils",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ],
+      "fields": [
+        "known_cuvees"
+      ],
+      "otherFieldCount": 0
+    },
+    {
+      "category": "Producers",
+      "kind": "updated",
+      "id": "Domäne Wachau",
+      "label": "Domäne Wachau",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ],
+      "fields": [
+        "known_cuvees"
+      ],
+      "otherFieldCount": 0
+    },
+    {
+      "category": "Producers",
+      "kind": "updated",
+      "id": "Hitomi Winery",
+      "label": "Hitomi Winery",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ],
+      "fields": [
+        "known_cuvees"
+      ],
+      "otherFieldCount": 0
+    },
+    {
+      "category": "Producers",
+      "kind": "updated",
+      "id": "Stags' Leap Winery",
+      "label": "Stags' Leap Winery",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ],
+      "fields": [
+        "known_cuvees"
+      ],
+      "otherFieldCount": 0
+    },
+    {
+      "category": "Producers",
+      "kind": "updated",
+      "id": "Stift Klosterneuburg",
+      "label": "Stift Klosterneuburg",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ],
+      "fields": [
+        "known_cuvees"
+      ],
+      "otherFieldCount": 0
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:it:tommaso-masciantonio-trappeto-di-caprafico",
+      "label": "Tommaso Masciantonio - Trappeto di Caprafico",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "updated",
+      "id": "prod:ca:grange-of-prince-edward-estate-winery",
+      "label": "Grange of Prince Edward Estate Winery",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ],
+      "fields": [
+        "summary"
+      ],
+      "otherFieldCount": 6
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "updated",
+      "id": "prod:si:verus",
+      "label": "Verus",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ],
+      "fields": [
+        "summary"
+      ],
+      "otherFieldCount": 6
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "updated",
+      "id": "prod:si:vinakras",
+      "label": "Vinakras",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ],
+      "fields": [
+        "summary"
+      ],
+      "otherFieldCount": 6
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "updated",
+      "id": "prod:at:weingut-und-heuriger-bernreiter",
+      "label": "Weingut und Heuriger Bernreiter",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ],
+      "fields": [
+        "summary"
+      ],
+      "otherFieldCount": 6
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Aloxe-Corton",
+      "label": "Aloxe-Corton",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Auxey-Duresses",
+      "label": "Auxey-Duresses",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Bairrada",
+      "label": "Bairrada",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Bandol",
+      "label": "Bandol",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Banyuls",
+      "label": "Banyuls",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Beaujolais-Villages",
+      "label": "Beaujolais-Villages",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Bierzo",
+      "label": "Bierzo",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Bourgogne Aligoté",
+      "label": "Bourgogne Aligoté",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Bourgogne Hautes-Côtes de Beaune",
+      "label": "Bourgogne Hautes-Côtes de Beaune",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Bourgogne Hautes-Côtes de Nuits",
+      "label": "Bourgogne Hautes-Côtes de Nuits",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Bouzeron",
+      "label": "Bouzeron",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Cahors",
+      "label": "Cahors",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Cerasuolo d'Abruzzo",
+      "label": "Cerasuolo d'Abruzzo",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Château-Chalon",
+      "label": "Château-Chalon",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Château-Grillet",
+      "label": "Château-Grillet",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Fixin",
+      "label": "Fixin",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Givry",
+      "label": "Givry",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Jumilla",
+      "label": "Jumilla",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Kamptal",
+      "label": "Kamptal",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Kremstal",
+      "label": "Kremstal",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Lirac",
+      "label": "Lirac",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Madiran",
+      "label": "Madiran",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Marsannay",
+      "label": "Marsannay",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Maury",
+      "label": "Maury",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Menetou-Salon",
+      "label": "Menetou-Salon",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Montagny",
+      "label": "Montagny",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Monthélie",
+      "label": "Monthélie",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Muscadet",
+      "label": "Muscadet",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Mâcon",
+      "label": "Mâcon",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Mâcon-Villages",
+      "label": "Mâcon-Villages",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Naoussa",
+      "label": "Naoussa",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Quincy",
+      "label": "Quincy",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Rasteau",
+      "label": "Rasteau",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Reuilly",
+      "label": "Reuilly",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Ribeira Sacra",
+      "label": "Ribeira Sacra",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Ribera del Duero",
+      "label": "Ribera del Duero",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Rosé des Riceys",
+      "label": "Rosé des Riceys",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Rueda",
+      "label": "Rueda",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Rías Baixas",
+      "label": "Rías Baixas",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Saint-Nicolas-de-Bourgueil",
+      "label": "Saint-Nicolas-de-Bourgueil",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Santenay",
+      "label": "Santenay",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Saumur-Champigny",
+      "label": "Saumur-Champigny",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Tavel",
+      "label": "Tavel",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Tokaji",
+      "label": "Tokaji",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Toro",
+      "label": "Toro",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Valdeorras",
+      "label": "Valdeorras",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Valdepeñas",
+      "label": "Valdepeñas",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Viré-Clessé",
+      "label": "Viré-Clessé",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Vougeot",
+      "label": "Vougeot",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    }
+  ]
+}
