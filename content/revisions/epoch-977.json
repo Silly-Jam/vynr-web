@@ -1,0 +1,1908 @@
+{
+  "schemaVersion": 1,
+  "editionId": "epoch-977",
+  "generatedAt": "2026-12-12T22:01:55Z",
+  "from": {
+    "epoch": 976,
+    "commit": "983bea5be8245435ca26266cc76d42d45c19c8d3",
+    "committedAt": "2026-12-13T01:35:05+08:00",
+    "registrySha256": "f6a8b800294a37e87e24a6d5c82bd2483190658624cb5bc9da6068f384374aa0"
+  },
+  "to": {
+    "epoch": 977,
+    "commit": "f6071ad0629bd33e7baee609b6824a348d0edd88",
+    "committedAt": "2026-12-13T06:01:17+08:00",
+    "registrySha256": "9e3563b82a61796bc94d50b3c5a71fd638fd551fe8355887736dcdc4fb89eb1d"
+  },
+  "changeCount": 200,
+  "categories": [
+    {
+      "category": "Vintage weather",
+      "added": 174,
+      "updated": 0,
+      "removed": 0
+    },
+    {
+      "category": "Producer knowledge",
+      "added": 1,
+      "updated": 9,
+      "removed": 0
+    },
+    {
+      "category": "Appellations",
+      "added": 0,
+      "updated": 16,
+      "removed": 0
+    }
+  ],
+  "changes": [
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1950:growing",
+      "label": "Burgundy · 1950 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1950:harvest",
+      "label": "Burgundy · 1950 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1951:growing",
+      "label": "Burgundy · 1951 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1951:harvest",
+      "label": "Burgundy · 1951 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1952:growing",
+      "label": "Burgundy · 1952 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1952:harvest",
+      "label": "Burgundy · 1952 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1953:growing",
+      "label": "Burgundy · 1953 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1953:harvest",
+      "label": "Burgundy · 1953 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1954:growing",
+      "label": "Burgundy · 1954 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1954:harvest",
+      "label": "Burgundy · 1954 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1955:growing",
+      "label": "Burgundy · 1955 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1955:harvest",
+      "label": "Burgundy · 1955 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1956:growing",
+      "label": "Burgundy · 1956 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1956:harvest",
+      "label": "Burgundy · 1956 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1957:growing",
+      "label": "Burgundy · 1957 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1957:harvest",
+      "label": "Burgundy · 1957 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1958:growing",
+      "label": "Burgundy · 1958 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1958:harvest",
+      "label": "Burgundy · 1958 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1959:growing",
+      "label": "Burgundy · 1959 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1959:harvest",
+      "label": "Burgundy · 1959 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1960:growing",
+      "label": "Burgundy · 1960 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1960:harvest",
+      "label": "Burgundy · 1960 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1961:growing",
+      "label": "Burgundy · 1961 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1961:harvest",
+      "label": "Burgundy · 1961 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1962:growing",
+      "label": "Burgundy · 1962 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1962:harvest",
+      "label": "Burgundy · 1962 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1963:growing",
+      "label": "Burgundy · 1963 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1963:harvest",
+      "label": "Burgundy · 1963 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1964:growing",
+      "label": "Burgundy · 1964 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1964:harvest",
+      "label": "Burgundy · 1964 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1965:growing",
+      "label": "Burgundy · 1965 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1965:harvest",
+      "label": "Burgundy · 1965 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1966:growing",
+      "label": "Burgundy · 1966 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1966:harvest",
+      "label": "Burgundy · 1966 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1967:growing",
+      "label": "Burgundy · 1967 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1967:harvest",
+      "label": "Burgundy · 1967 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1968:growing",
+      "label": "Burgundy · 1968 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1968:harvest",
+      "label": "Burgundy · 1968 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1969:growing",
+      "label": "Burgundy · 1969 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1969:harvest",
+      "label": "Burgundy · 1969 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1970:growing",
+      "label": "Burgundy · 1970 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1970:harvest",
+      "label": "Burgundy · 1970 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1971:growing",
+      "label": "Burgundy · 1971 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1971:harvest",
+      "label": "Burgundy · 1971 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1972:growing",
+      "label": "Burgundy · 1972 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1972:harvest",
+      "label": "Burgundy · 1972 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1973:growing",
+      "label": "Burgundy · 1973 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1973:harvest",
+      "label": "Burgundy · 1973 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1974:growing",
+      "label": "Burgundy · 1974 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1974:harvest",
+      "label": "Burgundy · 1974 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1975:growing",
+      "label": "Burgundy · 1975 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1975:harvest",
+      "label": "Burgundy · 1975 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1976:growing",
+      "label": "Burgundy · 1976 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1976:harvest",
+      "label": "Burgundy · 1976 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1977:growing",
+      "label": "Burgundy · 1977 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1977:harvest",
+      "label": "Burgundy · 1977 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1978:growing",
+      "label": "Burgundy · 1978 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1978:harvest",
+      "label": "Burgundy · 1978 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1979:growing",
+      "label": "Burgundy · 1979 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1979:harvest",
+      "label": "Burgundy · 1979 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1980:growing",
+      "label": "Burgundy · 1980 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1980:harvest",
+      "label": "Burgundy · 1980 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1981:growing",
+      "label": "Burgundy · 1981 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1981:harvest",
+      "label": "Burgundy · 1981 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1982:growing",
+      "label": "Burgundy · 1982 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1982:harvest",
+      "label": "Burgundy · 1982 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1983:growing",
+      "label": "Burgundy · 1983 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1983:harvest",
+      "label": "Burgundy · 1983 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1984:growing",
+      "label": "Burgundy · 1984 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1984:harvest",
+      "label": "Burgundy · 1984 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1985:growing",
+      "label": "Burgundy · 1985 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1985:harvest",
+      "label": "Burgundy · 1985 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1986:growing",
+      "label": "Burgundy · 1986 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1986:harvest",
+      "label": "Burgundy · 1986 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1987:growing",
+      "label": "Burgundy · 1987 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1987:harvest",
+      "label": "Burgundy · 1987 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1988:growing",
+      "label": "Burgundy · 1988 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1988:harvest",
+      "label": "Burgundy · 1988 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1989:growing",
+      "label": "Burgundy · 1989 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1989:harvest",
+      "label": "Burgundy · 1989 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1990:growing",
+      "label": "Burgundy · 1990 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1990:harvest",
+      "label": "Burgundy · 1990 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1991:growing",
+      "label": "Burgundy · 1991 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1991:harvest",
+      "label": "Burgundy · 1991 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1992:growing",
+      "label": "Burgundy · 1992 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1992:harvest",
+      "label": "Burgundy · 1992 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1993:growing",
+      "label": "Burgundy · 1993 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1993:harvest",
+      "label": "Burgundy · 1993 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1994:growing",
+      "label": "Burgundy · 1994 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1994:harvest",
+      "label": "Burgundy · 1994 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1995:growing",
+      "label": "Burgundy · 1995 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1995:harvest",
+      "label": "Burgundy · 1995 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1996:growing",
+      "label": "Burgundy · 1996 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1996:harvest",
+      "label": "Burgundy · 1996 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1997:growing",
+      "label": "Burgundy · 1997 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1997:harvest",
+      "label": "Burgundy · 1997 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1998:growing",
+      "label": "Burgundy · 1998 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1998:harvest",
+      "label": "Burgundy · 1998 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1999:growing",
+      "label": "Burgundy · 1999 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:1999:harvest",
+      "label": "Burgundy · 1999 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2000:growing",
+      "label": "Burgundy · 2000 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2000:harvest",
+      "label": "Burgundy · 2000 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2001:growing",
+      "label": "Burgundy · 2001 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2001:harvest",
+      "label": "Burgundy · 2001 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2002:growing",
+      "label": "Burgundy · 2002 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2002:harvest",
+      "label": "Burgundy · 2002 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2003:growing",
+      "label": "Burgundy · 2003 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2003:harvest",
+      "label": "Burgundy · 2003 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2004:growing",
+      "label": "Burgundy · 2004 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2004:harvest",
+      "label": "Burgundy · 2004 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2005:growing",
+      "label": "Burgundy · 2005 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2005:harvest",
+      "label": "Burgundy · 2005 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2006:growing",
+      "label": "Burgundy · 2006 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2006:harvest",
+      "label": "Burgundy · 2006 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2007:growing",
+      "label": "Burgundy · 2007 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2007:harvest",
+      "label": "Burgundy · 2007 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2008:growing",
+      "label": "Burgundy · 2008 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2008:harvest",
+      "label": "Burgundy · 2008 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2009:growing",
+      "label": "Burgundy · 2009 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2009:harvest",
+      "label": "Burgundy · 2009 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2010:growing",
+      "label": "Burgundy · 2010 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2010:harvest",
+      "label": "Burgundy · 2010 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2011:growing",
+      "label": "Burgundy · 2011 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2011:harvest",
+      "label": "Burgundy · 2011 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2012:growing",
+      "label": "Burgundy · 2012 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2012:harvest",
+      "label": "Burgundy · 2012 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2013:growing",
+      "label": "Burgundy · 2013 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2013:harvest",
+      "label": "Burgundy · 2013 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2014:growing",
+      "label": "Burgundy · 2014 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2014:harvest",
+      "label": "Burgundy · 2014 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2015:growing",
+      "label": "Burgundy · 2015 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2015:harvest",
+      "label": "Burgundy · 2015 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2016:growing",
+      "label": "Burgundy · 2016 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2016:harvest",
+      "label": "Burgundy · 2016 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2017:growing",
+      "label": "Burgundy · 2017 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2017:harvest",
+      "label": "Burgundy · 2017 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2018:growing",
+      "label": "Burgundy · 2018 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2018:harvest",
+      "label": "Burgundy · 2018 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2019:growing",
+      "label": "Burgundy · 2019 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2019:harvest",
+      "label": "Burgundy · 2019 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2020:growing",
+      "label": "Burgundy · 2020 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2020:harvest",
+      "label": "Burgundy · 2020 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2021:growing",
+      "label": "Burgundy · 2021 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2021:harvest",
+      "label": "Burgundy · 2021 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2022:growing",
+      "label": "Burgundy · 2022 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2022:harvest",
+      "label": "Burgundy · 2022 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2023:growing",
+      "label": "Burgundy · 2023 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2023:harvest",
+      "label": "Burgundy · 2023 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2024:growing",
+      "label": "Burgundy · 2024 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2024:harvest",
+      "label": "Burgundy · 2024 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2025:growing",
+      "label": "Burgundy · 2025 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2025:harvest",
+      "label": "Burgundy · 2025 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2026:growing",
+      "label": "Burgundy · 2026 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:burgundy:2026:harvest",
+      "label": "Burgundy · 2026 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:champagne:2022:growing",
+      "label": "Champagne · 2022 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:champagne:2022:harvest",
+      "label": "Champagne · 2022 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:champagne:2023:growing",
+      "label": "Champagne · 2023 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:champagne:2023:harvest",
+      "label": "Champagne · 2023 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:champagne:2024:growing",
+      "label": "Champagne · 2024 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:champagne:2024:harvest",
+      "label": "Champagne · 2024 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:champagne:2025:growing",
+      "label": "Champagne · 2025 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:champagne:2025:harvest",
+      "label": "Champagne · 2025 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:champagne:2026:growing",
+      "label": "Champagne · 2026 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:fr:champagne:2026:harvest",
+      "label": "Champagne · 2026 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:it:tuscany:2022:growing",
+      "label": "Tuscany · 2022 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:it:tuscany:2022:harvest",
+      "label": "Tuscany · 2022 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:it:tuscany:2023:growing",
+      "label": "Tuscany · 2023 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:it:tuscany:2023:harvest",
+      "label": "Tuscany · 2023 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:it:tuscany:2024:growing",
+      "label": "Tuscany · 2024 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:it:tuscany:2024:harvest",
+      "label": "Tuscany · 2024 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:it:tuscany:2025:growing",
+      "label": "Tuscany · 2025 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:it:tuscany:2025:harvest",
+      "label": "Tuscany · 2025 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:it:tuscany:2026:growing",
+      "label": "Tuscany · 2026 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "added",
+      "id": "weather:geo:it:tuscany:2026:harvest",
+      "label": "Tuscany · 2026 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "added",
+      "id": "prod:it:bisol",
+      "label": "Bisol",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ]
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "updated",
+      "id": "prod:us:bartholomew-estate-winery",
+      "label": "Bartholomew Estate Winery",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ],
+      "fields": [
+        "summary"
+      ],
+      "otherFieldCount": 6
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "updated",
+      "id": "prod:it:cantina-delsignore",
+      "label": "Cantina Delsignore",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ],
+      "fields": [
+        "summary"
+      ],
+      "otherFieldCount": 6
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "updated",
+      "id": "prod:it:casa-grazia",
+      "label": "Casa Grazia",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ],
+      "fields": [
+        "summary"
+      ],
+      "otherFieldCount": 6
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "updated",
+      "id": "prod:gr:domaine-repanis",
+      "label": "Domaine Repanis",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ],
+      "fields": [
+        "summary"
+      ],
+      "otherFieldCount": 6
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "updated",
+      "id": "prod:in:fratelli-wines",
+      "label": "Fratelli Wines",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ],
+      "fields": [
+        "summary"
+      ],
+      "otherFieldCount": 6
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "updated",
+      "id": "prod:pt:marques-de-borba",
+      "label": "Marquês de Borba",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ],
+      "fields": [
+        "summary"
+      ],
+      "otherFieldCount": 6
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "updated",
+      "id": "prod:it:perticaia",
+      "label": "Perticaia",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ],
+      "fields": [
+        "summary"
+      ],
+      "otherFieldCount": 6
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "updated",
+      "id": "prod:jp:rue-de-vin",
+      "label": "Rue de Vin",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ],
+      "fields": [
+        "summary"
+      ],
+      "otherFieldCount": 6
+    },
+    {
+      "category": "Producer knowledge",
+      "kind": "updated",
+      "id": "prod:hu:streit-zagonyi-winery",
+      "label": "Streit-Zágonyi Winery",
+      "datasets": [
+        "education/producer_education_v1.json"
+      ],
+      "fields": [
+        "summary"
+      ],
+      "otherFieldCount": 6
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Bonnezeaux",
+      "label": "Bonnezeaux",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Coteaux du Layon",
+      "label": "Coteaux du Layon",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Coteaux du Layon Premier Cru Chaume",
+      "label": "Coteaux du Layon Premier Cru Chaume",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Cérons",
+      "label": "Cérons",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Loazzolo",
+      "label": "Loazzolo",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Loupiac",
+      "label": "Loupiac",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Malvasia delle Lipari",
+      "label": "Malvasia delle Lipari",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Monbazillac",
+      "label": "Monbazillac",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Passito di Pantelleria",
+      "label": "Passito di Pantelleria",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Primitivo di Manduria Dolce Naturale",
+      "label": "Primitivo di Manduria Dolce Naturale",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Quarts de Chaume",
+      "label": "Quarts de Chaume",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Recioto della Valpolicella",
+      "label": "Recioto della Valpolicella",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Recioto di Soave",
+      "label": "Recioto di Soave",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Sainte-Croix-du-Mont",
+      "label": "Sainte-Croix-du-Mont",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Saussignac",
+      "label": "Saussignac",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Vin Santo",
+      "label": "Vin Santo",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    }
+  ]
+}

@@ -1,0 +1,812 @@
+{
+  "schemaVersion": 1,
+  "editionId": "epoch-976",
+  "generatedAt": "2026-12-12T22:01:55Z",
+  "from": {
+    "epoch": 975,
+    "commit": "a91cb4e9f54ed78eb02173bd331c7189a813a2b9",
+    "committedAt": "2026-12-11T06:27:34+08:00",
+    "registrySha256": "ee2df75a56f3b9d41d99bf26185365502533c58c1560ebad815039d5bfb95e4d"
+  },
+  "to": {
+    "epoch": 976,
+    "commit": "983bea5be8245435ca26266cc76d42d45c19c8d3",
+    "committedAt": "2026-12-13T01:35:05+08:00",
+    "registrySha256": "f6a8b800294a37e87e24a6d5c82bd2483190658624cb5bc9da6068f384374aa0"
+  },
+  "changeCount": 69,
+  "categories": [
+    {
+      "category": "Vintage weather",
+      "added": 0,
+      "updated": 30,
+      "removed": 0
+    },
+    {
+      "category": "Producers",
+      "added": 0,
+      "updated": 1,
+      "removed": 0
+    },
+    {
+      "category": "Place and style education",
+      "added": 0,
+      "updated": 1,
+      "removed": 0
+    },
+    {
+      "category": "Appellations",
+      "added": 0,
+      "updated": 37,
+      "removed": 0
+    }
+  ],
+  "changes": [
+    {
+      "category": "Vintage weather",
+      "kind": "updated",
+      "id": "weather:geo:fr:bordeaux:2022:growing",
+      "label": "Bordeaux · 2022 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "updated",
+      "id": "weather:geo:fr:bordeaux:2022:harvest",
+      "label": "Bordeaux · 2022 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "updated",
+      "id": "weather:geo:fr:bordeaux:2023:growing",
+      "label": "Bordeaux · 2023 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "updated",
+      "id": "weather:geo:fr:bordeaux:2023:harvest",
+      "label": "Bordeaux · 2023 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "updated",
+      "id": "weather:geo:fr:bordeaux:2024:growing",
+      "label": "Bordeaux · 2024 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "updated",
+      "id": "weather:geo:fr:bordeaux:2024:harvest",
+      "label": "Bordeaux · 2024 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "updated",
+      "id": "weather:geo:fr:bordeaux:2025:growing",
+      "label": "Bordeaux · 2025 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "updated",
+      "id": "weather:geo:fr:bordeaux:2025:harvest",
+      "label": "Bordeaux · 2025 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "updated",
+      "id": "weather:geo:fr:bordeaux:2026:growing",
+      "label": "Bordeaux · 2026 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "updated",
+      "id": "weather:geo:fr:bordeaux:2026:harvest",
+      "label": "Bordeaux · 2026 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "updated",
+      "id": "weather:geo:fr:chablis:2022:growing",
+      "label": "Chablis · 2022 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "updated",
+      "id": "weather:geo:fr:chablis:2022:harvest",
+      "label": "Chablis · 2022 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "updated",
+      "id": "weather:geo:fr:chablis:2023:growing",
+      "label": "Chablis · 2023 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "updated",
+      "id": "weather:geo:fr:chablis:2023:harvest",
+      "label": "Chablis · 2023 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "updated",
+      "id": "weather:geo:fr:chablis:2024:growing",
+      "label": "Chablis · 2024 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "updated",
+      "id": "weather:geo:fr:chablis:2024:harvest",
+      "label": "Chablis · 2024 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "updated",
+      "id": "weather:geo:fr:chablis:2025:growing",
+      "label": "Chablis · 2025 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "updated",
+      "id": "weather:geo:fr:chablis:2025:harvest",
+      "label": "Chablis · 2025 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "updated",
+      "id": "weather:geo:fr:chablis:2026:growing",
+      "label": "Chablis · 2026 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "updated",
+      "id": "weather:geo:fr:chablis:2026:harvest",
+      "label": "Chablis · 2026 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "updated",
+      "id": "weather:geo:nz:marlborough-gi:2022:growing",
+      "label": "Marlborough · 2022 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "updated",
+      "id": "weather:geo:nz:marlborough-gi:2022:harvest",
+      "label": "Marlborough · 2022 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "updated",
+      "id": "weather:geo:nz:marlborough-gi:2023:growing",
+      "label": "Marlborough · 2023 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "updated",
+      "id": "weather:geo:nz:marlborough-gi:2023:harvest",
+      "label": "Marlborough · 2023 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "updated",
+      "id": "weather:geo:nz:marlborough-gi:2024:growing",
+      "label": "Marlborough · 2024 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "updated",
+      "id": "weather:geo:nz:marlborough-gi:2024:harvest",
+      "label": "Marlborough · 2024 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "updated",
+      "id": "weather:geo:nz:marlborough-gi:2025:growing",
+      "label": "Marlborough · 2025 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "updated",
+      "id": "weather:geo:nz:marlborough-gi:2025:harvest",
+      "label": "Marlborough · 2025 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "updated",
+      "id": "weather:geo:nz:marlborough-gi:2026:growing",
+      "label": "Marlborough · 2026 · Growing season",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Vintage weather",
+      "kind": "updated",
+      "id": "weather:geo:nz:marlborough-gi:2026:harvest",
+      "label": "Marlborough · 2026 · Harvest",
+      "datasets": [
+        "weather/weather_seasons_v1.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Producers",
+      "kind": "updated",
+      "id": "Weingut Josef Jamek",
+      "label": "Weingut Josef Jamek",
+      "datasets": [
+        "ocr/producers_v1_extended.json"
+      ],
+      "fields": [
+        "primary_appellation"
+      ],
+      "otherFieldCount": 3
+    },
+    {
+      "category": "Place and style education",
+      "kind": "updated",
+      "id": "geo:fr:saussignac",
+      "label": "Saussignac",
+      "datasets": [
+        "education/wine_education.json"
+      ],
+      "fields": [
+        "description",
+        "style"
+      ],
+      "otherFieldCount": 0
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Alsace Grand Cru Kessler",
+      "label": "Alsace Grand Cru Kessler",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Banyuls",
+      "label": "Banyuls",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Bianco di Pitigliano",
+      "label": "Bianco di Pitigliano",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Boutenac",
+      "label": "Boutenac",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Buzet",
+      "label": "Buzet",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Chambertin-Clos de Bèze",
+      "label": "Chambertin-Clos de Bèze",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Chianti",
+      "label": "Chianti",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Clairette de Bellegarde",
+      "label": "Clairette de Bellegarde",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Côte de Nuits-Villages",
+      "label": "Côte de Nuits-Villages",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Dundee Hills",
+      "label": "Dundee Hills",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Estaing",
+      "label": "Estaing",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Faro",
+      "label": "Faro",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Faugères",
+      "label": "Faugères",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Grands-Échezeaux",
+      "label": "Grands-Échezeaux",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "La Romanée",
+      "label": "La Romanée",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Latricières-Chambertin",
+      "label": "Latricières-Chambertin",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Macvin du Jura",
+      "label": "Macvin du Jura",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Malvasia delle Lipari",
+      "label": "Malvasia delle Lipari",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Marcillac",
+      "label": "Marcillac",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Mazoyères-Chambertin",
+      "label": "Mazoyères-Chambertin",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Morellino di Scansano",
+      "label": "Morellino di Scansano",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Morey-Saint-Denis",
+      "label": "Morey-Saint-Denis",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Morgon",
+      "label": "Morgon",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Muscat de Frontignan",
+      "label": "Muscat de Frontignan",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Muscat de Lunel",
+      "label": "Muscat de Lunel",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Muscat de Mireval",
+      "label": "Muscat de Mireval",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Muscat de Rivesaltes",
+      "label": "Muscat de Rivesaltes",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Muscat de Saint-Jean-de-Minervois",
+      "label": "Muscat de Saint-Jean-de-Minervois",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Primitivo di Manduria Dolce Naturale",
+      "label": "Primitivo di Manduria Dolce Naturale",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Quincy",
+      "label": "Quincy",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Rasteau",
+      "label": "Rasteau",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Ribbon Ridge",
+      "label": "Ribbon Ridge",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Rosé des Riceys",
+      "label": "Rosé des Riceys",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Saint-Georges-Saint-Émilion",
+      "label": "Saint-Georges-Saint-Émilion",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Saint-Émilion",
+      "label": "Saint-Émilion",
+      "datasets": [
+        "atlas/appellations_v1_core.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Saussignac",
+      "label": "Saussignac",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [
+        "typical_wine_type"
+      ],
+      "otherFieldCount": 0
+    },
+    {
+      "category": "Appellations",
+      "kind": "updated",
+      "id": "Villány",
+      "label": "Villány",
+      "datasets": [
+        "atlas/appellations_v1_extended.json"
+      ],
+      "fields": [],
+      "otherFieldCount": 1
+    }
+  ]
+}
