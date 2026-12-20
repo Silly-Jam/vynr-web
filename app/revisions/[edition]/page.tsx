@@ -45,38 +45,12 @@ const KIND_LABEL: Record<string, string> = {
 
 function ChangeRow({ change }: { change: RevisionChange }) {
   return (
-    <li
-      style={{
-        display: "flex",
-        gap: "0.75rem",
-        alignItems: "baseline",
-        padding: "0.4rem 0",
-        borderBottom: "1px solid var(--atlas-separator)",
-      }}
-    >
-      <span
-        style={{
-          flex: "0 0 4.5rem",
-          fontSize: "0.75rem",
-          letterSpacing: "0.04em",
-          textTransform: "uppercase",
-          color: "var(--atlas-text-placeholder)",
-        }}
-      >
-        {KIND_LABEL[change.kind] ?? change.kind}
-      </span>
-      <span style={{ flex: 1, fontSize: "0.925rem", color: "var(--atlas-text)" }}>
+    <li className="revision-change">
+      <span>{KIND_LABEL[change.kind] ?? change.kind}</span>
+      <span>
         {change.label}
         {change.kind === "updated" && (
-          <span
-            style={{
-              color: "var(--atlas-text-secondary)",
-              fontSize: "0.85rem",
-            }}
-          >
-            {" "}
-            — {describeUpdate(change)}
-          </span>
+          <span> — {describeUpdate(change)}</span>
         )}
       </span>
     </li>
