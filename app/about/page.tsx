@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { APP_STORE_URL } from "@/lib/app-store";
+import { getActiveReferenceSources } from "@/lib/sources";
 
 export const metadata: Metadata = {
   title: "About",
@@ -119,6 +120,43 @@ export default function AboutPage() {
             Find vynr on the App Store &rarr;
           </a>
         </p>
+
+        <h2 id="sources">Sources &amp; acknowledgements</h2>
+        <p>
+          vynr&rsquo;s reference data draws on open public registers and
+          licensed datasets. Use of any source below does not imply
+          endorsement by or affiliation with its publisher.
+        </p>
+        <dl className="foundations">
+          {getActiveReferenceSources().map((source) => (
+            <div key={source.id}>
+              <dt>{source.name}.</dt>{" "}
+              <dd>
+                {source.summary}
+                {source.modificationDisclosure
+                  ? ` ${source.modificationDisclosure}`
+                  : ""}
+                {source.links.length > 0 && (
+                  <>
+                    {" "}
+                    {source.links.map((link, idx) => (
+                      <span key={link.url}>
+                        {idx > 0 && <span aria-hidden="true"> &middot; </span>}
+                        <a
+                          href={link.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          {link.label}
+                        </a>
+                      </span>
+                    ))}
+                  </>
+                )}
+              </dd>
+            </div>
+          ))}
+        </dl>
 
         <h2 id="silly-jam">Who makes it</h2>
         <p>

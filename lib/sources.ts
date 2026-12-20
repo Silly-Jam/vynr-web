@@ -1,0 +1,102 @@
+export interface ReferenceDataSourceLink {
+  label: string;
+  url: string;
+}
+
+export interface ReferenceDataSource {
+  id: string;
+  name: string;
+  license: string;
+  summary: string;
+  modificationDisclosure?: string;
+  links: ReferenceDataSourceLink[];
+  active: boolean;
+}
+
+export const REFERENCE_DATA_SOURCES: readonly ReferenceDataSource[] = [
+  {
+    id: 'copernicus-era5-land',
+    name: 'Copernicus Climate Change Service (ERA5-Land)',
+    license: 'CC BY 4.0',
+    summary:
+      'Contains modified Copernicus Climate Change Service information [2026]. Seasonal rainfall totals, mean temperatures and 1991–2020 comparisons are calculated from hourly ERA5-Land data.',
+    modificationDisclosure:
+      'Neither the European Commission nor ECMWF is responsible for any use that may be made of the Copernicus information or data it contains.',
+    links: [
+      {
+        label: 'CDS dataset',
+        url: 'https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land',
+      },
+      {
+        label: 'Licence',
+        url: 'https://creativecommons.org/licenses/by/4.0/',
+      },
+    ],
+    active: true,
+  },
+  {
+    id: 'official-wine-registers',
+    name: 'Official wine and geographical registers',
+    license: 'Etalab Licence Ouverte 2.0 / EU / U.S. Federal Public Domain',
+    summary:
+      'Appellation, geographical indication and producer recognition references include French government open data (data.gouv.fr), the European Union eAmbrosia register, and the U.S. TTB bonded winery register.',
+    links: [
+      {
+        label: 'data.gouv.fr',
+        url: 'https://www.data.gouv.fr/',
+      },
+      {
+        label: 'eAmbrosia',
+        url: 'https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/',
+      },
+      {
+        label: 'TTB',
+        url: 'https://www.ttb.gov/',
+      },
+    ],
+    active: true,
+  },
+  {
+    id: 'wikidata',
+    name: 'Wikidata',
+    license: 'CC0 1.0 Public Domain',
+    summary:
+      'Public-domain structured wine producer entities and multilingual labels used to support offline recognition.',
+    links: [
+      {
+        label: 'Wikidata',
+        url: 'https://www.wikidata.org/',
+      },
+      {
+        label: 'Licence',
+        url: 'https://creativecommons.org/publicdomain/zero/1.0/',
+      },
+    ],
+    active: true,
+  },
+  {
+    id: 'livex-lwin',
+    name: 'Liv-ex Wine Identification Number (LWIN)',
+    license: 'CC BY 4.0',
+    summary:
+      'Wine identification data provided by Liv-ex under the Creative Commons Attribution 4.0 International licence.',
+    modificationDisclosure:
+      'Selected data has been adapted and normalised for use in vynr. Use of LWIN does not imply endorsement by or affiliation with Liv-ex, and Liv-ex does not supply pricing, valuations, or recommendations to vynr.',
+    links: [
+      {
+        label: 'Liv-ex',
+        url: 'https://www.liv-ex.com/lwin/',
+      },
+      {
+        label: 'Licence',
+        url: 'https://creativecommons.org/licenses/by/4.0/',
+      },
+    ],
+    // Inactive until LWIN-derived records actually ship in published reference data.
+    active: false,
+  },
+];
+
+export function getActiveReferenceSources(): ReferenceDataSource[] {
+  return REFERENCE_DATA_SOURCES.filter((source) => source.active);
+}
