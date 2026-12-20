@@ -1,20 +1,21 @@
 import type { Metadata } from "next";
+import { ChangeList } from "./change-list";
+import { ChangeBrowser } from "./change-browser";
+import { PAGE_SIZE } from "@/lib/revision-browser";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { remark } from "remark";
 import html from "remark-html";
 import {
-  describeUpdate,
   formatDate,
   formatEpochRange,
   getAllEditions,
   getEdition,
   getHighlights,
-  groupByCategory,
   showsEveryChangeByDefault,
   summaryParts,
   type Edition,
-  type RevisionChange,
+  weatherSummary,
 } from "@/lib/revisions";
 
 export async function generateStaticParams() {
@@ -35,56 +36,6 @@ export async function generateMetadata({
       edition.changeCount === 1 ? "change" : "changes"
     } between published epoch ${edition.from.epoch} and ${edition.to.epoch}.`,
   };
-}
-
-const KIND_LABEL: Record<string, string> = {
-  added: "Added",
-  removed: "Removed",
-  updated: "Refined",
-};
-
-function ChangeRow({ change }: { change: RevisionChange }) {
-  return (
-    <li className="revision-change">
-      <span>{KIND_LABEL[change.kind] ?? change.kind}</span>
-      <span>
-        {change.label}
-        {change.kind === "updated" && (
-          <span> — {describeUpdate(change)}</span>
-        )}
-      </span>
-    </li>
-  );
-}
-
-function ChangeList({ changes }: { changes: RevisionChange[] }) {
-  return (
-    <>
-      {groupByCategory(changes).map((group, index) => (
-        <div key={`${group.category}-${index}`} style={{ marginBottom: "2rem" }}>
-          <h3
-            style={{
-              fontSize: "0.8rem",
-              letterSpacing: "0.06em",
-              textTransform: "uppercase",
-              color: "var(--atlas-text-placeholder)",
-              marginBottom: "0.5rem",
-            }}
-          >
-            {group.category}
-          </h3>
-          <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>
-            {group.changes.map((change) => (
-              <ChangeRow
-                key={`${change.category}-${change.kind}-${change.id}`}
-                change={change}
-              />
-            ))}
-          </ul>
-        </div>
-      ))}
-    </>
-  );
 }
 
 function Endpoints({ edition }: { edition: Edition }) {
@@ -127,6 +78,7 @@ export default async function EditionPage({
   const highlightsHtml = highlightsMarkdown
     ? (await remark().use(html).process(highlightsMarkdown)).toString()
     : null;
+  const weather = weatherSummary(edition.changes);
   const showAll = showsEveryChangeByDefault(edition);
 
   return (
@@ -216,6 +168,7 @@ export default async function EditionPage({
         <ChangeList changes={edition.changes} />
       ) : (
         <>
+          {weather && <p className="revision-weather">{weather}</p>}
           <ul
             style={{
               listStyle: "none",
@@ -243,19 +196,28 @@ export default async function EditionPage({
               </li>
             ))}
           </ul>
-          <details>
-            <summary
-              style={{
-                cursor: "pointer",
-                fontSize: "0.875rem",
-                color: "var(--atlas-tint)",
-                marginBottom: "1.5rem",
-              }}
-            >
-              All {edition.changeCount} changes
-            </summary>
-            <ChangeList changes={edition.changes} />
-          </details>
+          {edition.changes.length > PAGE_SIZE ? (
+            <ChangeBrowser
+              key={edition.editionId}
+              editionId={edition.editionId}
+              total={edition.changes.length}
+              first={edition.changes.slice(0, PAGE_SIZE)}
+            />
+          ) : (
+            <details>
+              <summary
+                style={{
+                  cursor: "pointer",
+                  fontSize: "0.875rem",
+                  color: "var(--atlas-tint)",
+                  marginBottom: "1.5rem",
+                }}
+              >
+                All {edition.changeCount} changes
+              </summary>
+              <ChangeList changes={edition.changes} />
+            </details>
+          )}
         </>
       )}
 
