@@ -2,7 +2,7 @@
   "$schema": "../../schemas/grapes.schema.json",
   "version": "1.0",
   "description": "Extended grape variety dataset - valid but less commonly encountered varieties",
-  "count": 174,
+  "count": 176,
   "provenance": {
     "source_name": "Manual curation",
     "license": "Proprietary - vynr app data",
@@ -2240,6 +2240,28 @@
         "zelen"
       ],
       "style_hint": "Semi-aromatic, fruity-herbal dry white",
+      "aging_potential": "short",
+      "typical_peak_offset_years": 3
+    },
+    {
+      "canonical_name": "Cabernet Japonais",
+      "color": "red",
+      "aliases": [],
+      "tokens": [
+        "cabernet japonais"
+      ],
+      "style_hint": "Medium-bodied red with soft tannins and moderate acidity",
+      "aging_potential": "short",
+      "typical_peak_offset_years": 3
+    },
+    {
+      "canonical_name": "Cabernet Suntory",
+      "color": "red",
+      "aliases": [],
+      "tokens": [
+        "cabernet suntory"
+      ],
+      "style_hint": "Medium-bodied red with balanced acidity and tannins",
       "aging_potential": "short",
       "typical_peak_offset_years": 3
     }
