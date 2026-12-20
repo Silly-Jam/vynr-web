@@ -4,7 +4,7 @@ import { describe, it } from 'node:test';
 import {
   REFERENCE_DATA_SOURCES,
   getActiveReferenceSources,
-} from '../sources.ts';
+} from '../sources';
 
 const aboutPage = readFileSync(
   new URL('../../app/about/page.tsx', import.meta.url),
@@ -57,8 +57,16 @@ describe('reference data sources and About page attribution', () => {
   });
 
   it('integrates Sources & acknowledgements into the existing /about page', () => {
-    assert.match(aboutPage, /id="sources"/);
-    assert.match(aboutPage, /getActiveReferenceSources/);
-    assert.match(aboutPage, /rel="noopener noreferrer"/);
+    const start = aboutPage.indexOf('id="sources"');
+    const end = aboutPage.indexOf('id="silly-jam"');
+    assert.ok(start !== -1 && end > start, 'sources section must precede Who makes it');
+
+    const sourcesSection = aboutPage.slice(start, end);
+    assert.match(sourcesSection, /<dl className="foundations">/);
+    assert.match(sourcesSection, /getActiveReferenceSources\(\)\.map/);
+    assert.match(sourcesSection, /<dt>\{source\.name\}\.<\/dt>/);
+    assert.match(sourcesSection, /source\.links\.map/);
+    assert.match(sourcesSection, /href=\{link\.url\}/);
+    assert.match(sourcesSection, /rel="noopener noreferrer"/);
   });
 });
