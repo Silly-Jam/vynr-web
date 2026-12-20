@@ -1,3 +1,4 @@
+import { browseChanges, PAGE_SIZE } from '../revision-browser';
 import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'fs';
@@ -15,6 +16,7 @@ import {
   parseEdition,
   showsEveryChangeByDefault,
   summaryParts,
+  weatherSummary,
   type Edition,
   type RevisionChange,
 } from '../revisions';
@@ -358,5 +360,32 @@ describe('formatDate', () => {
 
   it('returns an unparseable value unchanged rather than inventing a date', () => {
     assert.equal(formatDate('not a date'), 'not a date');
+  });
+});
+
+describe('large revision editions', () => {
+  it('counts additions by named identity, phase and vintage without counting refinements', () => {
+    const rows = many(10).map((row, i) => ({
+      ...row, category: 'Vintage weather',
+      id: `weather:geo:fr:${i < 4 ? 'a' : 'b'}:${2000 + i}:${i % 2 ? 'harvest' : 'growing'}`,
+    }));
+    assert.equal(weatherSummary([...rows, { ...rows[0], kind: 'updated' }]),
+      'Added 5 Growing and 5 Harvest records for 2 named places, covering vintages ranging from 2000 to 2009.');
+    assert.equal(weatherSummary([...rows, { ...rows[0], id: 'unknown' }]), null);
+    assert.equal(weatherSummary(rows.slice(0, 9)), null);
+  });
+
+  it('preserves order across page boundaries and a short final page', () => {
+    const rows = many(PAGE_SIZE * 2 + 1);
+    const pages = [0, 1, 2].map(page => browseChanges(rows, '', '', page));
+    assert.deepEqual(pages.map(p => p.rows.length), [PAGE_SIZE, PAGE_SIZE, 1]);
+    assert.deepEqual(pages.flatMap(p => p.rows), rows);
+  });
+
+  it('filters the full list before paging by category and independent search words', () => {
+    const target = change({ category: 'Vintage weather', label: 'Mâcon · 2008 · Harvest' });
+    const rows = [...many(90), target, { ...target, category: 'Producers' }];
+    assert.deepEqual(browseChanges(rows, 'Vintage weather', '2008 MACON', 0).rows, [target]);
+    assert.equal(browseChanges(rows, '', '2007 Macon', 0).total, 0);
   });
 });

@@ -169,24 +169,7 @@ export function showsEveryChangeByDefault(edition: Edition): boolean {
   return edition.changeCount < SHOW_ALL_THRESHOLD
 }
 
-/**
- * Changes grouped for rendering, preserving the order the generator emitted.
- *
- * Deliberately NOT re-sorted: the generator orders by declared category, then kind,
- * then label, and re-deriving that here would be a second ordering rule that could
- * disagree with the one the record was written in.
- */
-export function groupByCategory(
-  changes: RevisionChange[]
-): { category: string; changes: RevisionChange[] }[] {
-  const groups: { category: string; changes: RevisionChange[] }[] = []
-  for (const change of changes) {
-    const last = groups[groups.length - 1]
-    if (last && last.category === change.category) last.changes.push(change)
-    else groups.push({ category: change.category, changes: [change] })
-  }
-  return groups
-}
+export { describeUpdate, groupByCategory } from './revision-browser'
 
 /** `+2 · ~1` style counts for a category, omitting the zeroes. */
 export function summaryParts(summary: CategorySummary): string[] {
@@ -195,24 +178,6 @@ export function summaryParts(summary: CategorySummary): string[] {
   if (summary.updated) parts.push(`${summary.updated} refined`)
   if (summary.removed) parts.push(`${summary.removed} removed`)
   return parts
-}
-
-/**
- * What an `updated` change says about itself.
- *
- * A refinement to fields the record does not name is still reported — as a count, with
- * no field names. The alternative, saying nothing, would make a real change invisible;
- * naming them would put this repository's internal curation vocabulary on a public page.
- */
-export function describeUpdate(change: RevisionChange): string {
-  const named = change.fields ?? []
-  const other = change.otherFieldCount ?? 0
-  if (named.length && other) {
-    return `${named.join(', ')}, and ${other} further ${other === 1 ? 'detail' : 'details'}`
-  }
-  if (named.length) return named.join(', ')
-  if (other) return `${other} ${other === 1 ? 'detail' : 'details'}`
-  return 'refined'
 }
 
 export function formatEpochRange(edition: Edition): string {
@@ -246,4 +211,28 @@ export function formatDate(iso: string): string {
     month: 'long',
     day: 'numeric',
   })
+}
+
+/** Describe additions only. A range reports the outer vintages, never continuity. */
+export function weatherSummary(changes: RevisionChange[]): string | null {
+  const places = new Set<string>()
+  let growing = 0, harvest = 0, first = Infinity, last = -Infinity
+  for (const change of changes) {
+    if (change.category !== 'Vintage weather' || change.kind !== 'added') continue
+    const match = /^weather:(geo:.+):(\d{4}):(growing|harvest)$/.exec(change.id)
+    if (!match) return null
+    const [, place, vintage, phase] = match
+    places.add(place)
+    if (phase === 'growing') growing++
+    else harvest++
+    first = Math.min(first, Number(vintage))
+    last = Math.max(last, Number(vintage))
+  }
+  if (growing + harvest < SHOW_ALL_THRESHOLD) return null
+  const phases = [
+    growing && `${growing.toLocaleString('en-US')} Growing`,
+    harvest && `${harvest.toLocaleString('en-US')} Harvest`,
+  ].filter(Boolean).join(' and ')
+  const years = first === last ? `the ${first} vintage` : `vintages ranging from ${first} to ${last}`
+  return `Added ${phases} records for ${places.size.toLocaleString('en-US')} named ${places.size === 1 ? 'place' : 'places'}, covering ${years}.`
 }
