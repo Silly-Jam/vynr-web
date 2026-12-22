@@ -34,7 +34,7 @@ export default function TermsPage() {
             letterSpacing: "0.02em",
           }}
         >
-          Effective date: July 17, 2026
+          Effective date: December 22, 2026
         </p>
         <div
           style={{
@@ -134,6 +134,28 @@ export default function TermsPage() {
           You agree not to misuse the app, including attempting to interfere with
           its normal operation, reverse‑engineer it other than as permitted by
           law, or use it for any unlawful purpose.
+        </p>
+
+        <h2>Open‑licensed reference data</h2>
+        <p>
+          Certain reference datasets distributed with or updated by vynr &mdash;
+          including datasets licensed under Creative Commons Attribution 4.0
+          International (CC BY 4.0), Etalab Licence Ouverte 2.0, and CC0 1.0
+          Public Domain, as listed at{" "}
+          <a href="https://vynr.app/about#sources">
+            vynr.app/about#sources
+          </a>{" "}
+          and in the app under{" "}
+          <em>Settings &rarr; About vynr &rarr; Sources &amp; acknowledgements</em>{" "}
+          &mdash; remain governed solely by their respective open licences.
+        </p>
+        <p>
+          Nothing in these Terms (including the personal, non‑commercial use
+          and reverse‑engineering provisions above) restricts you from copying,
+          adapting, redistributing, or commercially reusing those underlying
+          open‑licensed datasets in accordance with their applicable licences.
+          Use of third‑party open‑licensed datasets does not imply endorsement
+          by or affiliation with their publishers.
         </p>
 
         <h2>Optional AI commentary</h2>
