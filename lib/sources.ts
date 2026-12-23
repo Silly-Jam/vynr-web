@@ -19,13 +19,17 @@ export const REFERENCE_DATA_SOURCES: readonly ReferenceDataSource[] = [
     name: 'Copernicus Climate Change Service (ERA5-Land)',
     license: 'CC BY 4.0',
     summary:
-      'Contains modified Copernicus Climate Change Service information [2026]. Seasonal rainfall totals, mean temperatures and 1991–2020 comparisons are calculated from hourly ERA5-Land data.',
+      'Contains modified Copernicus Climate Change Service information 2025. Neither the European Commission nor ECMWF is responsible for any use that may be made of the Copernicus information or data it contains. Copernicus Climate Change Service (2025): ERA5 Land hourly time-series data from 1950 to present. Copernicus Climate Change Service (C3S) Climate Data Store (CDS). DOI: 10.24381/ee82e357 (Accessed on 14-Dec-2026) © European Centre for Medium-Range Weather Forecasts (ECMWF). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).',
     modificationDisclosure:
-      'Neither the European Commission nor ECMWF is responsible for any use that may be made of the Copernicus information or data it contains.',
+      'vynr used hourly ERA5-Land time series to calculate mean air temperature at 2 m (°C) and total precipitation (mm) for estimated local Growing and Harvest windows. Where available, comparisons use matching seasons in 1991–2020. These windows do not identify observed picking dates.',
     links: [
       {
+        label: 'DOI',
+        url: 'https://doi.org/10.24381/ee82e357',
+      },
+      {
         label: 'CDS dataset',
-        url: 'https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land',
+        url: 'https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land-timeseries',
       },
       {
         label: 'Licence',

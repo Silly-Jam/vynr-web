@@ -28,6 +28,33 @@ describe('reference data sources and About page attribution', () => {
     }
   });
 
+  it('credits the ERA5-Land time-series dataset that the shipped weather file names', () => {
+    const era5Land = REFERENCE_DATA_SOURCES.find(
+      (s) => s.id === 'copernicus-era5-land',
+    );
+    assert.ok(era5Land, 'copernicus-era5-land entry must exist');
+    assert.equal(era5Land.license, 'CC BY 4.0');
+    assert.equal(
+      `${era5Land.summary} ${era5Land.modificationDisclosure}`,
+      'Contains modified Copernicus Climate Change Service information 2025. ' +
+        'Neither the European Commission nor ECMWF is responsible for any use that may be made of the Copernicus information or data it contains. ' +
+        'Copernicus Climate Change Service (2025): ERA5 Land hourly time-series data from 1950 to present. ' +
+        'Copernicus Climate Change Service (C3S) Climate Data Store (CDS). DOI: 10.24381/ee82e357 (Accessed on 14-Dec-2026) ' +
+        '© European Centre for Medium-Range Weather Forecasts (ECMWF). ' +
+        'Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). ' +
+        'vynr used hourly ERA5-Land time series to calculate mean air temperature at 2 m (°C) and total precipitation (mm) for estimated local Growing and Harvest windows. ' +
+        'Where available, comparisons use matching seasons in 1991–2020. These windows do not identify observed picking dates.',
+    );
+    assert.deepEqual(
+      era5Land.links.map((l) => l.url),
+      [
+        'https://doi.org/10.24381/ee82e357',
+        'https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land-timeseries',
+        'https://creativecommons.org/licenses/by/4.0/',
+      ],
+    );
+  });
+
   it('keeps LWIN attribution ready with CC BY 4.0 and non-pricing clarity while inactive', () => {
     const lwin = REFERENCE_DATA_SOURCES.find((s) => s.id === 'livex-lwin');
     assert.ok(lwin, 'livex-lwin entry must exist');
