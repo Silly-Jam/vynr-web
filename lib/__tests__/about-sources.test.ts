@@ -16,6 +16,7 @@ describe('reference data sources and About page attribution', () => {
     const active = getActiveReferenceSources();
     const activeIds = active.map((s) => s.id);
     assert.ok(activeIds.includes('copernicus-era5-land'));
+    assert.ok(activeIds.includes('copernicus-era5-monthly'));
     assert.ok(activeIds.includes('official-wine-registers'));
     assert.ok(activeIds.includes('wikidata'));
     assert.ok(!activeIds.includes('livex-lwin'));
@@ -50,6 +51,34 @@ describe('reference data sources and About page attribution', () => {
       [
         'https://doi.org/10.24381/ee82e357',
         'https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land-timeseries',
+        'https://creativecommons.org/licenses/by/4.0/',
+      ],
+    );
+  });
+
+  it('credits the ERA5 monthly single-levels dataset for annual world grids', () => {
+    const era5Monthly = REFERENCE_DATA_SOURCES.find(
+      (s) => s.id === 'copernicus-era5-monthly',
+    );
+    assert.ok(era5Monthly, 'copernicus-era5-monthly entry must exist');
+    assert.equal(era5Monthly.active, true);
+    assert.equal(era5Monthly.license, 'CC BY 4.0');
+    assert.equal(
+      `${era5Monthly.summary} ${era5Monthly.modificationDisclosure}`,
+      'Contains modified Copernicus Climate Change Service information 2025. ' +
+        'Neither the European Commission nor ECMWF is responsible for any use that may be made of the Copernicus information or data it contains. ' +
+        'Hersbach, H., Bell, B., Berrisford, P., Biavati, G., Horányi, A., Muñoz Sabater, J., Nicolas, J., Peubey, C., Radu, R., Rozum, I., Schepers, D., Simmons, A., Soci, C., Dee, D., Thépaut, J-N. (2023): ' +
+        'ERA5 monthly averaged data on single levels from 1940 to present. ' +
+        'Copernicus Climate Change Service (C3S) Climate Data Store (CDS). DOI: 10.24381/cds.f17050d7 ' +
+        '© European Centre for Medium-Range Weather Forecasts (ECMWF). ' +
+        'Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). ' +
+        'vynr weights ERA5 monthly grid cells by spherical area and monthly temperatures by days, and sums monthly precipitation depths for complete UTC years (1950–2025).',
+    );
+    assert.deepEqual(
+      era5Monthly.links.map((l) => l.url),
+      [
+        'https://doi.org/10.24381/cds.f17050d7',
+        'https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels-monthly-means',
         'https://creativecommons.org/licenses/by/4.0/',
       ],
     );
