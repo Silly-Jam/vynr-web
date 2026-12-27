@@ -96,8 +96,8 @@ export const REFERENCE_DATA_SOURCES: readonly ReferenceDataSource[] = [
         url: 'https://creativecommons.org/licenses/by/4.0/',
       },
     ],
-    // Inactive until LWIN-derived records actually ship in published reference data.
-    active: false,
+    // Active for 1.2.2 builds shipping LWIN recognition producers in bundled VRDB (SJAM-2322).
+    active: true,
   },
 ];
 

@@ -18,7 +18,7 @@ describe('reference data sources and About page attribution', () => {
     assert.ok(activeIds.includes('copernicus-era5-land'));
     assert.ok(activeIds.includes('official-wine-registers'));
     assert.ok(activeIds.includes('wikidata'));
-    assert.ok(!activeIds.includes('livex-lwin'));
+    assert.ok(activeIds.includes('livex-lwin'));
 
     for (const source of active) {
       assert.ok(source.links.length > 0, `${source.id} must expose links`);
@@ -55,10 +55,10 @@ describe('reference data sources and About page attribution', () => {
     );
   });
 
-  it('keeps LWIN attribution ready with CC BY 4.0 and non-pricing clarity while inactive', () => {
+  it('keeps LWIN attribution active with CC BY 4.0 and non-pricing clarity', () => {
     const lwin = REFERENCE_DATA_SOURCES.find((s) => s.id === 'livex-lwin');
     assert.ok(lwin, 'livex-lwin entry must exist');
-    assert.equal(lwin.active, false);
+    assert.equal(lwin.active, true);
     assert.equal(lwin.license, 'CC BY 4.0');
     assert.ok(
       lwin.links.some(
