@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { APP_STORE_URL } from "@/lib/app-store";
-import { getActiveReferenceSources } from "@/lib/sources";
+import {
+  REFERENCE_DATA_DOWNLOADS,
+  getActiveReferenceSources,
+} from "@/lib/sources";
 
 export const metadata: Metadata = {
   title: "About",
@@ -157,6 +160,29 @@ export default function AboutPage() {
             </div>
           ))}
         </dl>
+        <p>
+          Copies of the open-licensed weather datasets distributed with vynr
+          are publicly available without authentication via our signed{" "}
+          <a
+            href={REFERENCE_DATA_DOWNLOADS.manifestUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            reference data manifest
+          </a>{" "}
+          (
+          <a
+            href={REFERENCE_DATA_DOWNLOADS.signatureUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            signature
+          </a>
+          ). Each weather file listed in the manifest can be downloaded at{" "}
+          <code>{REFERENCE_DATA_DOWNLOADS.blobUrlTemplate}</code> using its
+          SHA-256 digest (served with standard HTTP gzip encoding; works in a
+          web browser or with <code>curl --compressed</code>).
+        </p>
 
         <h2 id="silly-jam">Who makes it</h2>
         <p>
