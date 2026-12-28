@@ -39,6 +39,30 @@ export const REFERENCE_DATA_SOURCES: readonly ReferenceDataSource[] = [
     active: true,
   },
   {
+    id: 'copernicus-era5-monthly',
+    name: 'Copernicus Climate Change Service (ERA5)',
+    license: 'CC BY 4.0',
+    summary:
+      'Contains modified Copernicus Climate Change Service information 2025. Neither the European Commission nor ECMWF is responsible for any use that may be made of the Copernicus information or data it contains. Hersbach, H., Bell, B., Berrisford, P., Biavati, G., Horányi, A., Muñoz Sabater, J., Nicolas, J., Peubey, C., Radu, R., Rozum, I., Schepers, D., Simmons, A., Soci, C., Dee, D., Thépaut, J-N. (2023): ERA5 monthly averaged data on single levels from 1940 to present. Copernicus Climate Change Service (C3S) Climate Data Store (CDS). DOI: 10.24381/cds.f17050d7 © European Centre for Medium-Range Weather Forecasts (ECMWF). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).',
+    modificationDisclosure:
+      'vynr weights ERA5 monthly grid cells by spherical area and monthly temperatures by days, and sums monthly precipitation depths for complete UTC years (1950–2025).',
+    links: [
+      {
+        label: 'DOI',
+        url: 'https://doi.org/10.24381/cds.f17050d7',
+      },
+      {
+        label: 'CDS dataset',
+        url: 'https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels-monthly-means',
+      },
+      {
+        label: 'Licence',
+        url: 'https://creativecommons.org/licenses/by/4.0/',
+      },
+    ],
+    active: true,
+  },
+  {
     id: 'official-wine-registers',
     name: 'Official wine and geographical registers',
     license: 'Etalab Licence Ouverte 2.0 / EU / U.S. Federal Public Domain',
@@ -96,8 +120,8 @@ export const REFERENCE_DATA_SOURCES: readonly ReferenceDataSource[] = [
         url: 'https://creativecommons.org/licenses/by/4.0/',
       },
     ],
-    // Inactive until LWIN-derived records actually ship in published reference data.
-    active: false,
+    // Active for 1.2.2 builds shipping LWIN recognition producers in bundled VRDB (SJAM-2322).
+    active: true,
   },
 ];
 
